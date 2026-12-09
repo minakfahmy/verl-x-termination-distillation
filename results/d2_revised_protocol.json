@@ -1,0 +1,13 @@
+{
+  "name": "Exploratory revised D2",
+  "spacing": 64,
+  "minimum_candidates": 4,
+  "shortlist": "Teacher top three earlier-stop probabilities",
+  "probability_floor": null,
+  "answer_budget": 512,
+  "decoding": "greedy",
+  "student": "Qwen/Qwen3-4B-Thinking-2507",
+  "student_revision": "768f209d9ea81521153ed38c47d515654e938aea",
+  "training_data_sha256": "6b8a5556543f94b99d0c45916aa231e581e974abe5ceb4a8fe0efb93bd3f5741",
+  "reason_for_revision": "Zero eligible traces under the original probability floor"
+}

@@ -1,0 +1,14 @@
+{
+  "evaluation_problems": 50,
+  "grading": "First complete Python fenced block; supplied MBPP tests; 3-second timeout",
+  "T0": {"natural":5,"U":2,"F":36,"closure_gap":34,"premature":3},
+  "S": {"natural":5,"U":3,"F":35,"closure_gap":32,"premature":2},
+  "D1": {"natural":8,"U":4,"F":35,"closure_gap":31,"premature":4},
+  "S_adapter": "results/S_adapter_2593999",
+  "D1_adapter": "results/D1_adapter_2594362",
+  "training_rows": 66,
+  "D1_loss": "0.75 CE + 0.25 bucketed forward KL",
+  "D2": "Not implemented",
+  "exact_replay_verified": false,
+  "teacher_numerical_qualification_verified": false
+}

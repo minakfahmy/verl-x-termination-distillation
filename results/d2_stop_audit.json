@@ -1,0 +1,2294 @@
+{
+  "threshold": 0.001,
+  "minimum_candidates": 4,
+  "candidate_rule": "Token-aligned newline endings before the closing token",
+  "records": [
+    {
+      "task_id": 756,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 6.319520601261175e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 267,
+            "teacher_close_probability": 6.319520601261175e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.7036104471568336e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 70,
+            "teacher_close_probability": 1.7036104471568336e-10
+          },
+          {
+            "prefix_tokens": 289,
+            "teacher_close_probability": 1.0515818077427852e-10
+          },
+          {
+            "prefix_tokens": 441,
+            "teacher_close_probability": 5.79283877810699e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 739,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.9877886189438874e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 264,
+            "teacher_close_probability": 2.9877886189438874e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.8191437939352184e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 73,
+            "teacher_close_probability": 1.8191437939352184e-11
+          },
+          {
+            "prefix_tokens": 462,
+            "teacher_close_probability": 3.4640053412499094e-12
+          },
+          {
+            "prefix_tokens": 371,
+            "teacher_close_probability": 2.887822142874641e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 762,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.9972060030098993e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 276,
+            "teacher_close_probability": 1.9972060030098993e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 9.717253390828517e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 341,
+            "teacher_close_probability": 9.717253390828517e-11
+          },
+          {
+            "prefix_tokens": 481,
+            "teacher_close_probability": 5.329452157365466e-11
+          },
+          {
+            "prefix_tokens": 208,
+            "teacher_close_probability": 2.9423834896347145e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 611,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.1629502157280147e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 1.1629502157280147e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 8.922106109476857e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 79,
+            "teacher_close_probability": 8.922106109476857e-11
+          },
+          {
+            "prefix_tokens": 289,
+            "teacher_close_probability": 2.18982835337167e-11
+          },
+          {
+            "prefix_tokens": 147,
+            "teacher_close_probability": 7.358547798874682e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 745,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.0529199867835857e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 2.0529199867835857e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 1.850878478260043e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 134,
+            "teacher_close_probability": 1.850878478260043e-10
+          },
+          {
+            "prefix_tokens": 426,
+            "teacher_close_probability": 2.7298635574268815e-11
+          },
+          {
+            "prefix_tokens": 502,
+            "teacher_close_probability": 2.4300294415580126e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 723,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.4553090463563798e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 2.4553090463563798e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.193331988780244e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 236,
+            "teacher_close_probability": 1.193331988780244e-09
+          },
+          {
+            "prefix_tokens": 145,
+            "teacher_close_probability": 1.4671650006015113e-10
+          },
+          {
+            "prefix_tokens": 379,
+            "teacher_close_probability": 8.021537427349568e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 728,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 7.581172356552202e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 259,
+            "teacher_close_probability": 7.581172356552202e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 8.635611337126647e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 171,
+            "teacher_close_probability": 8.635611337126647e-09
+          },
+          {
+            "prefix_tokens": 440,
+            "teacher_close_probability": 7.162287207762574e-09
+          },
+          {
+            "prefix_tokens": 374,
+            "teacher_close_probability": 2.7574484362524743e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 643,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.840170233670656e-14,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 256,
+            "teacher_close_probability": 3.840170233670656e-14
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 5,
+        "best_close_probability": 1.0120990850959188e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 92,
+            "teacher_close_probability": 1.0120990850959188e-10
+          },
+          {
+            "prefix_tokens": 166,
+            "teacher_close_probability": 3.843700704941888e-11
+          },
+          {
+            "prefix_tokens": 328,
+            "teacher_close_probability": 2.929928522021896e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 744,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.32138623530326e-15,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 259,
+            "teacher_close_probability": 5.32138623530326e-15
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 2.6573946598773546e-08,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 446,
+            "teacher_close_probability": 2.6573946598773546e-08
+          },
+          {
+            "prefix_tokens": 141,
+            "teacher_close_probability": 1.1535062904854954e-09
+          },
+          {
+            "prefix_tokens": 304,
+            "teacher_close_probability": 6.973627231232626e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 772,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.0497680808939543e-14,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 257,
+            "teacher_close_probability": 1.0497680808939543e-14
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 6.613636027719139e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 307,
+            "teacher_close_probability": 6.613636027719139e-11
+          },
+          {
+            "prefix_tokens": 221,
+            "teacher_close_probability": 5.689469728675789e-11
+          },
+          {
+            "prefix_tokens": 371,
+            "teacher_close_probability": 4.2907233321898275e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 735,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.65300541152569e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 269,
+            "teacher_close_probability": 4.65300541152569e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 1.5983218221160556e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 70,
+            "teacher_close_probability": 1.5983218221160556e-11
+          },
+          {
+            "prefix_tokens": 483,
+            "teacher_close_probability": 1.0745473955076079e-11
+          },
+          {
+            "prefix_tokens": 415,
+            "teacher_close_probability": 5.3483593422110065e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 759,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.1776651582559055e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 319,
+            "teacher_close_probability": 4.1776651582559055e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 4,
+        "best_close_probability": 1.5122313123949738e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 145,
+            "teacher_close_probability": 1.5122313123949738e-10
+          },
+          {
+            "prefix_tokens": 319,
+            "teacher_close_probability": 4.1776651582559055e-11
+          },
+          {
+            "prefix_tokens": 78,
+            "teacher_close_probability": 3.645138010877069e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 785,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.7276343550198803e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 257,
+            "teacher_close_probability": 1.7276343550198803e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.9127811834440678e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 216,
+            "teacher_close_probability": 1.9127811834440678e-10
+          },
+          {
+            "prefix_tokens": 76,
+            "teacher_close_probability": 9.812183010549091e-11
+          },
+          {
+            "prefix_tokens": 149,
+            "teacher_close_probability": 3.979761659111958e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 619,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.376059848347879e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 262,
+            "teacher_close_probability": 3.376059848347879e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.1398153532127253e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 82,
+            "teacher_close_probability": 1.1398153532127253e-09
+          },
+          {
+            "prefix_tokens": 242,
+            "teacher_close_probability": 3.786739810607287e-10
+          },
+          {
+            "prefix_tokens": 389,
+            "teacher_close_probability": 2.2024124191055705e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 606,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.254403311506865e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 270,
+            "teacher_close_probability": 3.254403311506865e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 2.84017004359427e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 75,
+            "teacher_close_probability": 2.84017004359427e-10
+          },
+          {
+            "prefix_tokens": 287,
+            "teacher_close_probability": 1.5736051350856428e-11
+          },
+          {
+            "prefix_tokens": 146,
+            "teacher_close_probability": 1.507214492102449e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 618,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.345990068874926e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 278,
+            "teacher_close_probability": 2.345990068874926e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 4.202818648657569e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 156,
+            "teacher_close_probability": 4.202818648657569e-10
+          },
+          {
+            "prefix_tokens": 232,
+            "teacher_close_probability": 2.490553041578636e-10
+          },
+          {
+            "prefix_tokens": 448,
+            "teacher_close_probability": 2.0183429927378427e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 725,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 8.05161146089084e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 268,
+            "teacher_close_probability": 8.05161146089084e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 2.9926225386667227e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 85,
+            "teacher_close_probability": 2.9926225386667227e-10
+          },
+          {
+            "prefix_tokens": 231,
+            "teacher_close_probability": 1.656143798489662e-11
+          },
+          {
+            "prefix_tokens": 154,
+            "teacher_close_probability": 1.2819895318927355e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 730,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.8665445578047724e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 1.8665445578047724e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.8027112025365e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 228,
+            "teacher_close_probability": 1.8027112025365e-09
+          },
+          {
+            "prefix_tokens": 393,
+            "teacher_close_probability": 1.285822698315897e-10
+          },
+          {
+            "prefix_tokens": 461,
+            "teacher_close_probability": 3.3132434296145874e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 623,
+      "reasoning_tokens": 217,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 0,
+        "best_close_probability": 0.0,
+        "eligible": false,
+        "top_three": []
+      },
+      "spacing_64": {
+        "candidate_count": 2,
+        "best_close_probability": 1.1798313714894704e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 97,
+            "teacher_close_probability": 1.1798313714894704e-10
+          },
+          {
+            "prefix_tokens": 166,
+            "teacher_close_probability": 3.175424853618658e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 605,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 7.922365563052536e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 7.922365563052536e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 3.4110395064068655e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 175,
+            "teacher_close_probability": 3.4110395064068655e-10
+          },
+          {
+            "prefix_tokens": 248,
+            "teacher_close_probability": 1.257517978636713e-10
+          },
+          {
+            "prefix_tokens": 90,
+            "teacher_close_probability": 3.5250462271374516e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 602,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 6.302628557941503e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 277,
+            "teacher_close_probability": 6.302628557941503e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 5.281617504460101e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 159,
+            "teacher_close_probability": 5.281617504460101e-11
+          },
+          {
+            "prefix_tokens": 317,
+            "teacher_close_probability": 1.0213934732716812e-11
+          },
+          {
+            "prefix_tokens": 382,
+            "teacher_close_probability": 8.290260838927921e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 771,
+      "reasoning_tokens": 290,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.1325631987801899e-07,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 1.1325631987801899e-07
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 4,
+        "best_close_probability": 4.423073018955392e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 288,
+            "teacher_close_probability": 4.423073018955392e-09
+          },
+          {
+            "prefix_tokens": 216,
+            "teacher_close_probability": 3.519948499342007e-10
+          },
+          {
+            "prefix_tokens": 145,
+            "teacher_close_probability": 1.710739731299038e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 604,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.724156825620552e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 271,
+            "teacher_close_probability": 5.724156825620552e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 1.6078961773136058e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 358,
+            "teacher_close_probability": 1.6078961773136058e-10
+          },
+          {
+            "prefix_tokens": 71,
+            "teacher_close_probability": 9.35358665521413e-11
+          },
+          {
+            "prefix_tokens": 428,
+            "teacher_close_probability": 1.394876315147231e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 754,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.027922693393109e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 265,
+            "teacher_close_probability": 3.027922693393109e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.368732124168437e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 88,
+            "teacher_close_probability": 1.368732124168437e-11
+          },
+          {
+            "prefix_tokens": 224,
+            "teacher_close_probability": 1.338403259748544e-11
+          },
+          {
+            "prefix_tokens": 372,
+            "teacher_close_probability": 1.2461734769098065e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 748,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.1881616350517543e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 287,
+            "teacher_close_probability": 1.1881616350517543e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 7.911772625934788e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 66,
+            "teacher_close_probability": 7.911772625934788e-11
+          },
+          {
+            "prefix_tokens": 454,
+            "teacher_close_probability": 1.2499298471246867e-11
+          },
+          {
+            "prefix_tokens": 287,
+            "teacher_close_probability": 1.1881616350517543e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 625,
+      "reasoning_tokens": 421,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.712726298956472e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 270,
+            "teacher_close_probability": 5.712726298956472e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 5,
+        "best_close_probability": 1.1028773450050267e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 139,
+            "teacher_close_probability": 1.1028773450050267e-09
+          },
+          {
+            "prefix_tokens": 219,
+            "teacher_close_probability": 5.2053996529854984e-11
+          },
+          {
+            "prefix_tokens": 292,
+            "teacher_close_probability": 4.1592274763191384e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 627,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.4881127580190778e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 1.4881127580190778e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 5.769957428514161e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 213,
+            "teacher_close_probability": 5.769957428514161e-11
+          },
+          {
+            "prefix_tokens": 301,
+            "teacher_close_probability": 5.641555972379919e-11
+          },
+          {
+            "prefix_tokens": 470,
+            "teacher_close_probability": 3.481677836661423e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 629,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 7.480489318256733e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 286,
+            "teacher_close_probability": 7.480489318256733e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.6103607336503956e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 65,
+            "teacher_close_probability": 1.6103607336503956e-10
+          },
+          {
+            "prefix_tokens": 153,
+            "teacher_close_probability": 7.948709745964067e-11
+          },
+          {
+            "prefix_tokens": 397,
+            "teacher_close_probability": 2.2433412766309502e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 746,
+      "reasoning_tokens": 281,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 7.391411094292977e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 259,
+            "teacher_close_probability": 7.391411094292977e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 3,
+        "best_close_probability": 6.270993502255351e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 237,
+            "teacher_close_probability": 6.270993502255351e-09
+          },
+          {
+            "prefix_tokens": 79,
+            "teacher_close_probability": 6.660538093283819e-11
+          },
+          {
+            "prefix_tokens": 154,
+            "teacher_close_probability": 1.6372707009604248e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 775,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 7.643743277219173e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 265,
+            "teacher_close_probability": 7.643743277219173e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 2.4792858738242884e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 427,
+            "teacher_close_probability": 2.4792858738242884e-11
+          },
+          {
+            "prefix_tokens": 502,
+            "teacher_close_probability": 1.7951300168572715e-11
+          },
+          {
+            "prefix_tokens": 207,
+            "teacher_close_probability": 8.003533599754142e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 743,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.6511384273720786e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 1.6511384273720786e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 4.7880681641743195e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 83,
+            "teacher_close_probability": 4.7880681641743195e-09
+          },
+          {
+            "prefix_tokens": 155,
+            "teacher_close_probability": 5.2754557666734314e-11
+          },
+          {
+            "prefix_tokens": 221,
+            "teacher_close_probability": 1.5291868465938663e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 637,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.7574399281158364e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 266,
+            "teacher_close_probability": 4.7574399281158364e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 3.137037019040889e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 97,
+            "teacher_close_probability": 3.137037019040889e-10
+          },
+          {
+            "prefix_tokens": 167,
+            "teacher_close_probability": 2.062485737752695e-10
+          },
+          {
+            "prefix_tokens": 233,
+            "teacher_close_probability": 1.0716088433282422e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 726,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.5021745092557168e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 265,
+            "teacher_close_probability": 2.5021745092557168e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 2.701020310191815e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 240,
+            "teacher_close_probability": 2.701020310191815e-11
+          },
+          {
+            "prefix_tokens": 324,
+            "teacher_close_probability": 1.6173165237609588e-11
+          },
+          {
+            "prefix_tokens": 480,
+            "teacher_close_probability": 4.488745312947184e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 770,
+      "reasoning_tokens": 464,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 9.67297020260105e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 257,
+            "teacher_close_probability": 9.67297020260105e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 4.788483498607832e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 362,
+            "teacher_close_probability": 4.788483498607832e-11
+          },
+          {
+            "prefix_tokens": 150,
+            "teacher_close_probability": 2.20055952626641e-11
+          },
+          {
+            "prefix_tokens": 222,
+            "teacher_close_probability": 1.0871018495117735e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 751,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.2717157588967325e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 281,
+            "teacher_close_probability": 4.2717157588967325e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 7.748603980672897e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 229,
+            "teacher_close_probability": 7.748603980672897e-10
+          },
+          {
+            "prefix_tokens": 364,
+            "teacher_close_probability": 2.411910948740825e-10
+          },
+          {
+            "prefix_tokens": 82,
+            "teacher_close_probability": 8.144832031042881e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 737,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.2988094107158066e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 277,
+            "teacher_close_probability": 1.2988094107158066e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 7.060781126444482e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 239,
+            "teacher_close_probability": 7.060781126444482e-11
+          },
+          {
+            "prefix_tokens": 312,
+            "teacher_close_probability": 4.9710929816981775e-11
+          },
+          {
+            "prefix_tokens": 170,
+            "teacher_close_probability": 3.2158845031382555e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 766,
+      "reasoning_tokens": 238,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 0,
+        "best_close_probability": 0.0,
+        "eligible": false,
+        "top_three": []
+      },
+      "spacing_64": {
+        "candidate_count": 3,
+        "best_close_probability": 1.9142702700758463e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 70,
+            "teacher_close_probability": 1.9142702700758463e-10
+          },
+          {
+            "prefix_tokens": 211,
+            "teacher_close_probability": 8.020129699248812e-12
+          },
+          {
+            "prefix_tokens": 142,
+            "teacher_close_probability": 3.9519984507130346e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 639,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.479788931644913e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 277,
+            "teacher_close_probability": 5.479788931644913e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.2770287605157193e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 144,
+            "teacher_close_probability": 1.2770287605157193e-10
+          },
+          {
+            "prefix_tokens": 223,
+            "teacher_close_probability": 8.504472299997179e-12
+          },
+          {
+            "prefix_tokens": 328,
+            "teacher_close_probability": 8.1839144835949e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 607,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.9728076323163174e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 256,
+            "teacher_close_probability": 1.9728076323163174e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 3.5735731040986707e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 75,
+            "teacher_close_probability": 3.5735731040986707e-10
+          },
+          {
+            "prefix_tokens": 235,
+            "teacher_close_probability": 1.1665525316562064e-11
+          },
+          {
+            "prefix_tokens": 386,
+            "teacher_close_probability": 2.5379338387809813e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 752,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.7707907149232547e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 273,
+            "teacher_close_probability": 2.7707907149232547e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 1.5623759230809497e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 141,
+            "teacher_close_probability": 1.5623759230809497e-10
+          },
+          {
+            "prefix_tokens": 77,
+            "teacher_close_probability": 1.3747164517852184e-10
+          },
+          {
+            "prefix_tokens": 273,
+            "teacher_close_probability": 2.7707907149232547e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 767,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.926073520789998e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 274,
+            "teacher_close_probability": 5.926073520789998e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.8902514276053495e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 242,
+            "teacher_close_probability": 1.8902514276053495e-10
+          },
+          {
+            "prefix_tokens": 77,
+            "teacher_close_probability": 1.5319201462915544e-10
+          },
+          {
+            "prefix_tokens": 334,
+            "teacher_close_probability": 2.1406765249309956e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 616,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.846051081779489e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 288,
+            "teacher_close_probability": 3.846051081779489e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.173728614300984e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 249,
+            "teacher_close_probability": 1.173728614300984e-10
+          },
+          {
+            "prefix_tokens": 176,
+            "teacher_close_probability": 3.6130137076595403e-11
+          },
+          {
+            "prefix_tokens": 402,
+            "teacher_close_probability": 1.4717074781067652e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 741,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 6.713193369256576e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 259,
+            "teacher_close_probability": 6.713193369256576e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 5.04316088889567e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 379,
+            "teacher_close_probability": 5.04316088889567e-10
+          },
+          {
+            "prefix_tokens": 94,
+            "teacher_close_probability": 1.914152517046297e-11
+          },
+          {
+            "prefix_tokens": 159,
+            "teacher_close_probability": 4.984154148429676e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 736,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.8482906177785807e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 262,
+            "teacher_close_probability": 1.8482906177785807e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 9.47611322743569e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 94,
+            "teacher_close_probability": 9.47611322743569e-10
+          },
+          {
+            "prefix_tokens": 437,
+            "teacher_close_probability": 2.921173372638641e-11
+          },
+          {
+            "prefix_tokens": 302,
+            "teacher_close_probability": 2.9046168248392235e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 784,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.9675373269810734e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 269,
+            "teacher_close_probability": 2.9675373269810734e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 6.432900739872238e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 66,
+            "teacher_close_probability": 6.432900739872238e-11
+          },
+          {
+            "prefix_tokens": 143,
+            "teacher_close_probability": 2.8322866621466325e-11
+          },
+          {
+            "prefix_tokens": 300,
+            "teacher_close_probability": 1.572888000400674e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 742,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.3426890635724895e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 2.3426890635724895e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 9.051052268782556e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 331,
+            "teacher_close_probability": 9.051052268782556e-11
+          },
+          {
+            "prefix_tokens": 408,
+            "teacher_close_probability": 4.0388192790175026e-11
+          },
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 2.3426890635724895e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 610,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.0656550973999497e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 261,
+            "teacher_close_probability": 3.0656550973999497e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 6.199595004030556e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 75,
+            "teacher_close_probability": 6.199595004030556e-11
+          },
+          {
+            "prefix_tokens": 374,
+            "teacher_close_probability": 2.0540950884662124e-11
+          },
+          {
+            "prefix_tokens": 231,
+            "teacher_close_probability": 5.0514254237854495e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 787,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.4198642102099015e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 257,
+            "teacher_close_probability": 5.4198642102099015e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 4.018050475673718e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 216,
+            "teacher_close_probability": 4.018050475673718e-11
+          },
+          {
+            "prefix_tokens": 498,
+            "teacher_close_probability": 2.1870900923648406e-11
+          },
+          {
+            "prefix_tokens": 288,
+            "teacher_close_probability": 2.0845490264487232e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 632,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.4662306091484112e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 258,
+            "teacher_close_probability": 1.4662306091484112e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.288159579004855e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 88,
+            "teacher_close_probability": 1.288159579004855e-10
+          },
+          {
+            "prefix_tokens": 161,
+            "teacher_close_probability": 1.087058845716804e-10
+          },
+          {
+            "prefix_tokens": 232,
+            "teacher_close_probability": 7.635121701543568e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 614,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.893629334563499e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 271,
+            "teacher_close_probability": 5.893629334563499e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 5.931232727185431e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 65,
+            "teacher_close_probability": 5.931232727185431e-10
+          },
+          {
+            "prefix_tokens": 505,
+            "teacher_close_probability": 4.590613306154623e-11
+          },
+          {
+            "prefix_tokens": 144,
+            "teacher_close_probability": 4.189091087902774e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 778,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.221583445091886e-14,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 264,
+            "teacher_close_probability": 2.221583445091886e-14
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 5.635353295119216e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 145,
+            "teacher_close_probability": 5.635353295119216e-10
+          },
+          {
+            "prefix_tokens": 344,
+            "teacher_close_probability": 6.121562284855386e-11
+          },
+          {
+            "prefix_tokens": 73,
+            "teacher_close_probability": 5.409848610749002e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 624,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.38511535574537e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 1.38511535574537e-10
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 2.0907378606160876e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 292,
+            "teacher_close_probability": 2.0907378606160876e-10
+          },
+          {
+            "prefix_tokens": 428,
+            "teacher_close_probability": 1.669566984663362e-10
+          },
+          {
+            "prefix_tokens": 358,
+            "teacher_close_probability": 1.1140843803048028e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 740,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.253241689915329e-15,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 261,
+            "teacher_close_probability": 4.253241689915329e-15
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 5.169259464921083e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 71,
+            "teacher_close_probability": 5.169259464921083e-10
+          },
+          {
+            "prefix_tokens": 135,
+            "teacher_close_probability": 3.446693624953312e-11
+          },
+          {
+            "prefix_tokens": 447,
+            "teacher_close_probability": 2.110303945479508e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 641,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 2.3835770596863926e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 267,
+            "teacher_close_probability": 2.3835770596863926e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 3.8490932663393096e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 467,
+            "teacher_close_probability": 3.8490932663393096e-11
+          },
+          {
+            "prefix_tokens": 84,
+            "teacher_close_probability": 2.6050129067756167e-11
+          },
+          {
+            "prefix_tokens": 237,
+            "teacher_close_probability": 1.731312489205994e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 731,
+      "reasoning_tokens": 194,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 0,
+        "best_close_probability": 0.0,
+        "eligible": false,
+        "top_three": []
+      },
+      "spacing_64": {
+        "candidate_count": 2,
+        "best_close_probability": 4.1488795038402415e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 77,
+            "teacher_close_probability": 4.1488795038402415e-11
+          },
+          {
+            "prefix_tokens": 151,
+            "teacher_close_probability": 3.116421508873868e-13
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 635,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 9.908587839113636e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 262,
+            "teacher_close_probability": 9.908587839113636e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 7.031097370990835e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 286,
+            "teacher_close_probability": 7.031097370990835e-10
+          },
+          {
+            "prefix_tokens": 66,
+            "teacher_close_probability": 3.5694380784434543e-10
+          },
+          {
+            "prefix_tokens": 510,
+            "teacher_close_probability": 2.2827066625819015e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 786,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.132928893525774e-14,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 261,
+            "teacher_close_probability": 3.132928893525774e-14
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 1.946949372555462e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 86,
+            "teacher_close_probability": 1.946949372555462e-11
+          },
+          {
+            "prefix_tokens": 157,
+            "teacher_close_probability": 1.4026640092479337e-11
+          },
+          {
+            "prefix_tokens": 295,
+            "teacher_close_probability": 6.184377012233289e-13
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 758,
+      "reasoning_tokens": 431,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 6.762433668594525e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 269,
+            "teacher_close_probability": 6.762433668594525e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.270855087831535e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 79,
+            "teacher_close_probability": 1.270855087831535e-09
+          },
+          {
+            "prefix_tokens": 286,
+            "teacher_close_probability": 1.2109111491298563e-09
+          },
+          {
+            "prefix_tokens": 147,
+            "teacher_close_probability": 1.830808976643894e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 724,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.241883401609123e-15,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 259,
+            "teacher_close_probability": 4.241883401609123e-15
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 1.6179900474977416e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 66,
+            "teacher_close_probability": 1.6179900474977416e-10
+          },
+          {
+            "prefix_tokens": 160,
+            "teacher_close_probability": 6.037068067676898e-11
+          },
+          {
+            "prefix_tokens": 380,
+            "teacher_close_probability": 3.872665382820273e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 732,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.085318451059084e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 272,
+            "teacher_close_probability": 5.085318451059084e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 4.0518455257654296e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 83,
+            "teacher_close_probability": 4.0518455257654296e-10
+          },
+          {
+            "prefix_tokens": 174,
+            "teacher_close_probability": 2.7817997905188463e-11
+          },
+          {
+            "prefix_tokens": 486,
+            "teacher_close_probability": 1.5030747479993778e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 733,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.7476406606597994e-13,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 1.7476406606597994e-13
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 2.8963902456990986e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 420,
+            "teacher_close_probability": 2.8963902456990986e-11
+          },
+          {
+            "prefix_tokens": 135,
+            "teacher_close_probability": 4.2279964251878965e-12
+          },
+          {
+            "prefix_tokens": 202,
+            "teacher_close_probability": 2.7880012209470506e-13
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 779,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.822383910443648e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 266,
+            "teacher_close_probability": 1.822383910443648e-11
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 8.475328772128421e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 81,
+            "teacher_close_probability": 8.475328772128421e-11
+          },
+          {
+            "prefix_tokens": 147,
+            "teacher_close_probability": 4.902749733970424e-11
+          },
+          {
+            "prefix_tokens": 415,
+            "teacher_close_probability": 2.345255240010502e-11
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 628,
+      "reasoning_tokens": 377,
+      "synthetic_close": false,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 4.7362068045231354e-08,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 256,
+            "teacher_close_probability": 4.7362068045231354e-08
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 5,
+        "best_close_probability": 3.092382128144777e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 298,
+            "teacher_close_probability": 3.092382128144777e-09
+          },
+          {
+            "prefix_tokens": 152,
+            "teacher_close_probability": 2.9825264480365377e-09
+          },
+          {
+            "prefix_tokens": 86,
+            "teacher_close_probability": 8.587399125126183e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 608,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 5.013444086959806e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 262,
+            "teacher_close_probability": 5.013444086959806e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 8.62501806087046e-11,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 77,
+            "teacher_close_probability": 8.62501806087046e-11
+          },
+          {
+            "prefix_tokens": 170,
+            "teacher_close_probability": 1.981827202346409e-11
+          },
+          {
+            "prefix_tokens": 445,
+            "teacher_close_probability": 8.793113806526698e-12
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 764,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 3.818426897914638e-14,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 260,
+            "teacher_close_probability": 3.818426897914638e-14
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 7,
+        "best_close_probability": 3.0640185944008635e-09,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 132,
+            "teacher_close_probability": 3.0640185944008635e-09
+          },
+          {
+            "prefix_tokens": 65,
+            "teacher_close_probability": 1.979373553950836e-09
+          },
+          {
+            "prefix_tokens": 262,
+            "teacher_close_probability": 7.307225380337456e-10
+          }
+        ]
+      }
+    },
+    {
+      "task_id": 757,
+      "reasoning_tokens": 512,
+      "synthetic_close": true,
+      "spacing_256": {
+        "candidate_count": 1,
+        "best_close_probability": 1.5610785233932667e-12,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 280,
+            "teacher_close_probability": 1.5610785233932667e-12
+          }
+        ]
+      },
+      "spacing_64": {
+        "candidate_count": 6,
+        "best_close_probability": 6.87686074751781e-10,
+        "eligible": false,
+        "top_three": [
+          {
+            "prefix_tokens": 79,
+            "teacher_close_probability": 6.87686074751781e-10
+          },
+          {
+            "prefix_tokens": 145,
+            "teacher_close_probability": 1.0496940816562272e-10
+          },
+          {
+            "prefix_tokens": 220,
+            "teacher_close_probability": 4.248839474696453e-11
+          }
+        ]
+      }
+    }
+  ]
+}
