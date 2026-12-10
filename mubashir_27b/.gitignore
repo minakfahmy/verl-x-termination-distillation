@@ -1,0 +1,40 @@
+__pycache__/
+*.pyc
+.DS_Store
+# generated benchmark items and raw datasets live in the workspace, not git
+data/items/
+data/raw/
+runs/
+
+# --- preservation hardening (B2) ---
+# model weights, adapters, checkpoints: stored outside git, referenced by manifest hashes
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+/models/
+/checkpoints/
+/adapters/
+# caches and environments
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+# logs and local scratch
+logs/
+*.log
+slurm-*.out
+# credentials
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.netrc
+.huggingface/

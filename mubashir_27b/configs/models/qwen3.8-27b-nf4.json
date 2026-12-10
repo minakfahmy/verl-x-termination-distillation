@@ -1,0 +1,25 @@
+{
+  "name": "qwen3.8-27b-base-nf4",
+  "backend": "hf",
+  "model_id": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "path": "${ULTRON_MODEL_ROOT}/Qwen3.8-27B",
+  "integrity_manifest": "data/manifests/model-qwen3.8-27b.json",
+  "adapter": null,
+  "architecture": "Qwen3_5ForCausalLM",
+  "quantization": {"method": "bitsandbytes-nf4", "double_quant": true, "compute_dtype": "bfloat16", "quant_storage": "uint8"},
+  "device": "cuda:0",
+  "attn_implementation": "sdpa",
+  "max_context_tokens": 16384,
+  "chat_format": "hf-chat-template sha256:c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+  "chat": {
+    "template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+    "assistant_header": "<|im_start|>assistant\n",
+    "reasoning_efforts": ["low", "medium", "xhigh"]
+  },
+  "special_tokens": {"<|endoftext|>": 248044, "<|im_start|>": 248045, "<|im_end|>": 248046, "<think>": 248068, "</think>": 248069},
+  "stop_tokens": ["<|im_end|>", "<|endoftext|>"],
+  "pad_token": "<|endoftext|>",
+  "env_lock": "configs/env.lock.json",
+  "note": "Text-only load of the VLM checkpoint (vision tower not loaded). ULTRON_MODEL_ROOT=/scratch/<user>/resume-ai/models on Turing (read-only use). B3: CPU-validated only; GPU pilot needs approval."
+}

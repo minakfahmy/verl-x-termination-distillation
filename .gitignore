@@ -1,5 +1,24 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
-.env
+.venv/
+venv/
+# OS
 .DS_Store
+Thumbs.db
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+# Weights, tensors and run outputs: never commit
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+logs/
+runs/
+slurm-*.out

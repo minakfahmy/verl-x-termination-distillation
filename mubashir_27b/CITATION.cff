@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the released adapters, please cite it as below."
+title: "ULTRON / VERL-X: termination-aware distillation of reasoning models"
+type: software
+license: Apache-2.0
+date-released: "2026-12-04"
+repository-code: "https://github.com/machackgo/ULTRON-VERLX"
+authors:
+  - family-names: Faraz
+    given-names: Mohammed Mubashir Uddin
+  - family-names: Maheshwari
+    given-names: Sandhia
+  - family-names: Belnekar
+    given-names: Janhavi Gajanan
+  - family-names: Fahmy
+    given-names: Mina
+abstract: "WPI CS541 (Deep Learning, Fall 2026) course project of team ULTRON: termination-aware knowledge distillation of reasoning models, with an evaluation harness and released 27B LoRA adapters."

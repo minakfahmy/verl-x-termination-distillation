@@ -1,0 +1,82 @@
+{
+ "_comment": "VERL-X seccomp profile (2026-10-12; v2 after independent review). Default allow; listed syscalls return EPERM; clone with CLONE_NEWUSER returns EPERM. clone3 is NOT listed: apptainer returns EPERM whatever errnoRet says and an EPERM clone3 breaks threads, so the backend wrapper stacks its own clone3 -> ENOSYS filter. Any edit changes the sha256 pinned in limit_layer.",
+ "defaultAction": "SCMP_ACT_ALLOW",
+ "architectures": [
+  "SCMP_ARCH_X86_64"
+ ],
+ "syscalls": [
+  {
+   "names": [
+    "acct",
+    "add_key",
+    "adjtimex",
+    "bpf",
+    "chroot",
+    "clock_adjtime",
+    "clock_settime",
+    "delete_module",
+    "fanotify_init",
+    "finit_module",
+    "fsconfig",
+    "fsmount",
+    "fsopen",
+    "fspick",
+    "init_module",
+    "io_uring_enter",
+    "io_uring_register",
+    "io_uring_setup",
+    "ioperm",
+    "iopl",
+    "kcmp",
+    "kexec_file_load",
+    "kexec_load",
+    "keyctl",
+    "lookup_dcookie",
+    "mount",
+    "mount_setattr",
+    "move_mount",
+    "name_to_handle_at",
+    "open_by_handle_at",
+    "open_tree",
+    "perf_event_open",
+    "pidfd_getfd",
+    "pivot_root",
+    "process_madvise",
+    "process_vm_readv",
+    "process_vm_writev",
+    "ptrace",
+    "quotactl",
+    "quotactl_fd",
+    "reboot",
+    "request_key",
+    "setns",
+    "settimeofday",
+    "swapoff",
+    "swapon",
+    "syslog",
+    "umount2",
+    "unshare",
+    "uselib",
+    "userfaultfd",
+    "vhangup"
+   ],
+   "action": "SCMP_ACT_ERRNO",
+   "errnoRet": 1
+  },
+  {
+   "names": [
+    "clone"
+   ],
+   "action": "SCMP_ACT_ERRNO",
+   "errnoRet": 1,
+   "args": [
+    {
+     "index": 0,
+     "value": 268435456,
+     "valueTwo": 268435456,
+     "op": "SCMP_CMP_MASKED_EQ"
+    }
+   ]
+  }
+ ]
+}

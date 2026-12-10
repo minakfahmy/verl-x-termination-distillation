@@ -1,0 +1,13 @@
+ULTRON / VERL-X research code
+Copyright 2026 Mohammed Mubashir Uddin Faraz and the WPI CS541 team ULTRON contributors (see CONTRIBUTORS.md)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains no model weights. The released LoRA adapters (Hugging Face, see docs/MODELS.md) are
+derived from Qwen/Qwen3.8-27B (Apache-2.0). The distillation adapters are also derivative works of the teacher
+Qwen/Qwen3.8-Flash-Next-FP8, under the Qwen community licence 1.0; its notice ships with each adapter repository.
+
+verlx/verlx_harness/kd/pins/ holds the teacher's config.json and a few header values from the teacher repository; the
+Qwen community licence 1.0 text is in verlx/third_party/Qwen-community-1.0-LICENSE.txt.
+
+verlx/verlx_harness/graders/lcb.py ports code from LiveCodeBench (MIT licence); see verlx/THIRD_PARTY_NOTICES.md.

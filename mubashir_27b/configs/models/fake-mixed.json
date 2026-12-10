@@ -1,0 +1,12 @@
+{
+  "name": "fake-mixed",
+  "backend": "fake",
+  "model_id": "ultron/fake-mixed",
+  "revision": "fake-1",
+  "chat_format": "fake-plain-1",
+  "fake": {"seed": 11, "mix": {
+    "correct": 0.45, "incorrect": 0.15, "malformed": 0.08, "no_marker": 0.07, "truncated": 0.05,
+    "thinking_unclosed": 0.04, "empty": 0.03, "timeout": 0.05, "error_transient": 0.05,
+    "error_persistent": 0.03}},
+  "note": "CPU validation only: exercises every outcome path of the runner and scorer."
+}

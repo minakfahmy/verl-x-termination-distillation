@@ -1,0 +1,64 @@
+{
+  "protocol": "ultron-b5c-1",
+  "frozen": "2026-10-10, before any B5C held-out item was sent to a model; not to be edited after the first B5C job starts",
+  "approval": "B5C baseline extension (coding, grounding, tool use, instruction following) authorized by the project owner 2026-10-10: <= 12 A30 GPU-hours",
+  "suite": {"name": "ultron-bench-1.0-b5c", "sha256": "89f3b5b7729f0936fcd372060104fd2dadc1b5f761c447dabc372c2a24cf7210", "split": "test"},
+  "runs_dir": "b5c",
+  "model_config": "configs/models/qwen3.8-27b-nf4.json",
+  "generation_code_sha256": "abdc7a91404b959a1565fde58879c1b19f9d908ed0bfc63360417bff6b4c32b9",
+  "evaluator_code_sha256": "6acb2001cb8c72061cdf4070f40c35c6a6460b324542f1384d375bd220a5edca",
+  "budgeted_runs": ["n-code", "n-ground", "n-tool", "n-if", "t"],
+  "pairing": {"t": ["n-code", "n-ground", "n-tool", "n-if"]},
+  "runs": {
+    "n-code": {
+      "role": "arm N, coding: HumanEval+ generation, MBPP+ single-bug repair, CRUXEval output prediction",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 1, "capped": true,
+      "tasks": ["code.cruxeval_o", "code.debug_mbpp", "code.humaneval_plus"], "variants": false, "expected_items": 260,
+      "time_limit": "02:45:00", "runner_budget_s": 8940, "grace_s": 600, "worst_case_unit_s": 600, "unit": "batch"
+    },
+    "n-ground": {
+      "role": "arm N, evidence grounding: fictional-entity QA (answered/insufficient/conflict), claim verification, SQuAD 2.0 abstention anchor",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 1, "capped": true,
+      "tasks": ["ground.claim", "ground.qa", "ground.squad2"], "variants": false, "expected_items": 180,
+      "time_limit": "01:45:00", "runner_budget_s": 5340, "grace_s": 600, "worst_case_unit_s": 600, "unit": "batch"
+    },
+    "n-tool": {
+      "role": "arm N, tool-use readiness: BFCL v3 simple/multiple/parallel/irrelevance in the native tool format",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 1, "capped": true,
+      "tasks": ["tool.bfcl_irrelevance", "tool.bfcl_multiple", "tool.bfcl_parallel", "tool.bfcl_simple"], "variants": false, "expected_items": 160,
+      "time_limit": "01:00:00", "runner_budget_s": 2640, "grace_s": 600, "worst_case_unit_s": 600, "unit": "batch"
+    },
+    "n-if": {
+      "role": "arm N, instruction following: IFEval (verbatim prompts), structured JSON extraction with/without injected contrary instructions",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 1, "capped": true,
+      "tasks": ["if.ifeval", "if.json_struct"], "variants": false, "expected_items": 190,
+      "time_limit": "02:15:00", "runner_budget_s": 7140, "grace_s": 600, "worst_case_unit_s": 600, "unit": "batch"
+    },
+    "t": {
+      "role": "arm T (thinking on, effort low, seeded), paired subset: the 5 test items per task with the lowest sha256(item_id), all 12 tasks",
+      "gen": "configs/gen/T-v2.json", "batch_size": 1, "shards": 1, "capped": true, "limit_per_task": 5,
+      "tasks": null, "variants": false, "expected_items": 60,
+      "time_limit": "04:00:00", "runner_budget_s": 13560, "grace_s": 480, "worst_case_unit_s": 440, "unit": "item"
+    }
+  },
+  "execution": {
+    "slurm": {"account": "<account>", "partition": "<partition>", "gres": "gpu:A30:1", "cpus_per_task": 8, "mem": "64G", "nodelist": "<gpu-node>"},
+    "max_attempts": 1,
+    "setup_allowance_s": 300,
+    "memory_watchdog_device_mib": 22700,
+    "budget_gpu_hours": 12,
+    "budget_rule": "sum of all B5C job time limits (11.75 h) <= 12 A30 GPU-hours, so the ceiling holds even if every job runs to its limit; no B5C job is resubmitted unless the summed limits of all B5C jobs stay <= 12 h",
+    "scope_reduction_rule": "capped runs: a run that reaches its time budget stops after the batch in flight; its unrun items are SKIPPED and reported. Within an N run, items run in item_id order, which is a uniformly random (hash) order within each task, but tasks run in alphabetical order, so a cut-off removes the tail of the last task(s); coverage is reported per task and accuracy is computed over attempted items with the SKIPPED count shown.",
+    "never": ["batch size 8", "raising max_new_tokens", "retrying a truncated or errored item", "executing model-generated code outside the sandbox"]
+  },
+  "scoring": {
+    "where": "Mac (macOS Seatbelt sandbox for code execution); Turing compute nodes refuse unprivileged user namespaces (probe job <job-id>), so model-generated code is never executed on Turing",
+    "truncation_policy": "identical to B5B: finish_reason 'length' is never retried, keeps its raw text, is scored by the frozen strict scorer (0 without a valid final answer) and counted in truncation_rate",
+    "deviations": ["BFCL in the native XML tool format with an independent AST checker: not leaderboard-comparable", "IFEval: language:response_language prompts excluded; four instruction types use approximate checkers (no nltk/langdetect), reported with a sensitivity analysis", "HumanEval+/MBPP+ executed with the EvalPlus test harness in a local sandbox, not the evalplus package"]
+  },
+  "analysis_plan": {
+    "primary": "per task: n, correct, strict accuracy with Wilson 95% CI, invalid-output rate, truncation rate, failure categories; per family: macro accuracy over tasks with task-stratified bootstrap CI (no cross-family composite)",
+    "secondary": ["lenient accuracy (diagnostic)", "grounding: status/label accuracy, citation precision/recall, accuracy by kind (answered/insufficient/conflict; supported/contradicted/NEI; answerable/unanswerable)", "tool use: failure reasons (no call, wrong function, wrong value, missing/unknown parameter, wrong call count, hallucinated function), parse errors", "IFEval: prompt- and instruction-level strict and loose accuracy; accuracy on prompts with exact checkers only; per-instruction-type accuracy", "structured output: pure-JSON rate, fenced rate, values-correct rate, clean vs injected", "coding: execution status breakdown; debugging by mutation operator"],
+    "paired": "t vs n on the 60 shared items: per family 2x2 counts, exact McNemar, paired difference with bootstrap CI; indicative only (n = 10-20 per family)"
+  }
+}

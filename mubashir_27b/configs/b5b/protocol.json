@@ -1,0 +1,60 @@
+{
+  "protocol": "ultron-b5b-1",
+  "frozen": "2026-10-09, before any held-out item was sent to a model; not to be edited after the first B5B job starts",
+  "approval": "B5B full baseline (Phase E) authorized by the project owner 2026-10-09: CPU preparation + GPU baseline, <= 42 A30 GPU-hours",
+  "suite": {"name": "ultron-bench-1.0-b1", "sha256": "9a0c21a30c1fe9815fc50d83de56ca6f14d990c8c1bc4773263c73df1ffe0a9f", "split": "test"},
+  "model_config": "configs/models/qwen3.8-27b-nf4.json",
+  "generation_code_sha256": "41b804c7b145a741298bfb5abb9a9ed5fa5477be3b5da69739dc05a0bbb286a7",
+  "evaluator_code_sha256": "ca21bd8b5557c64c6709c844d0ed4105f095ddb05237d161f085d64004bff54c",
+  "runs": {
+    "n": {
+      "role": "primary: arm N (thinking off), all canonical test items",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 2,
+      "tasks": null, "variants": false, "expected_items": 210,
+      "time_limit": "04:55:00", "runner_budget_s": 16500, "grace_s": 720,
+      "worst_case_unit_s": 600, "unit": "batch"
+    },
+    "t": {
+      "role": "primary: arm T (thinking on, effort low), all canonical test items, paired with n",
+      "gen": "configs/gen/T-v2.json", "batch_size": 1, "shards": 4,
+      "tasks": null, "variants": false, "expected_items": 210,
+      "time_limit": "06:50:00", "runner_budget_s": 23400, "grace_s": 540,
+      "worst_case_unit_s": 440, "unit": "item"
+    },
+    "nv": {
+      "role": "secondary (budget-gated): arm N on logic tasks with surface variants; consistency across variants and batch-composition sensitivity on the 100 canonical logic items it shares with n",
+      "gen": "configs/gen/N-v2.json", "batch_size": 4, "shards": 2,
+      "tasks": ["logic.knights", "logic.zebra"], "variants": true, "expected_items": 300,
+      "time_limit": "06:40:00", "runner_budget_s": 22800, "grace_s": 720,
+      "worst_case_unit_s": 600, "unit": "batch",
+      "go_rule": "submit only after every n and t shard has ended, and only if 42 - (A30 GPU-hours consumed by all B5B jobs, from sacct, rounded up to 0.1) >= sum of nv time limits + 0.5"
+    }
+  },
+  "execution": {
+    "slurm": {"account": "<account>", "partition": "<partition>", "gres": "gpu:A30:1", "cpus_per_task": 8, "mem": "64G", "nodelist": "<gpu-node>"},
+    "max_attempts": 1,
+    "setup_allowance_s": 300,
+    "memory_watchdog_device_mib": 22700,
+    "order": ["n shards", "t shards", "nv shards (if go_rule passes)"],
+    "budget_gpu_hours": 42,
+    "never": ["batch size 8", "mixing batch sizes within a run", "raising max_new_tokens or retrying a truncated item", "retrying an OOM at the same shape", "re-running completed items"]
+  },
+  "truncation_policy": {
+    "rule": "A response that ends at the token budget (finish_reason 'length') is never retried and keeps its raw text. It is scored by the frozen strict scorer: without a valid final answer it scores 0 and is categorized invalid; it is counted in truncation_rate regardless of its score.",
+    "status_label": "TRUNCATED",
+    "sensitivity": "accuracy with every truncated response scored 0 is reported next to the primary accuracy"
+  },
+  "status_taxonomy": {
+    "COMPLETED": "terminal record, finish_reason stop",
+    "TRUNCATED": "terminal record, finish_reason length",
+    "FAILED": "wall-clock timeout or infrastructure error (attempts exhausted)",
+    "SKIPPED": "planned but never attempted (budget or job ended)",
+    "BLOCKED": "capability family with no validated benchmark implementation; not run"
+  },
+  "analysis_plan": {
+    "primary": "per task and per family accuracy for n and t on canonical test items (strict scoring), Wilson 95% CI per task, task-stratified bootstrap 95% CI per family (10,000 resamples, seed 20261009)",
+    "paired": "t vs n on identical items: per-task 2x2 tables, exact McNemar with Holm adjustment across tasks, paired bootstrap CI of the accuracy difference; per level as descriptive counts",
+    "secondary": ["invalid-output, truncation and failure breakdown per task", "accuracy by difficulty level", "partial-credit diagnostics among wrong answers (zebra cells, knights roles, planning first failure, optimality, stale replay)", "output-token distributions", "nv: all-renderings-correct and consistent-correctness over complete variant groups; n vs nv agreement on the shared canonical items (response identity, answer identity, correctness agreement)"],
+    "no_composite": "no cross-family or overall score is computed"
+  }
+}

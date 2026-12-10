@@ -1,0 +1,271 @@
+{
+  "built_unix": 1791568629,
+  "built_with": {
+    "host": "<gpu-node>",
+    "python": "3.12.3"
+  },
+  "code_sha256": "b93cf1edcee41624492ce713ac30c860ba84071195a6f80a5a465776159b46f7",
+  "config": {
+    "global_seed": 20261009,
+    "heldout_policy": "test/*.gold.jsonl may be read only by the scoring step of an approved Phase E run. Prompt templates, parsers and decoding settings are developed on dev only and frozen (prompt_version) before any test item is sent to a model.",
+    "suite": "ultron-bench-1.0-b1",
+    "tasks": {
+      "logic.knights": {
+        "levels": [
+          {
+            "people": 3
+          },
+          {
+            "people": 4
+          },
+          {
+            "people": 5
+          },
+          {
+            "people": 6
+          }
+        ],
+        "per_level": {
+          "dev": 2,
+          "test": 10
+        }
+      },
+      "logic.zebra": {
+        "levels": [
+          {
+            "attributes": 3,
+            "houses": 3
+          },
+          {
+            "attributes": 4,
+            "houses": 3
+          },
+          {
+            "attributes": 4,
+            "houses": 4
+          },
+          {
+            "attributes": 5,
+            "houses": 4
+          },
+          {
+            "attributes": 5,
+            "houses": 5
+          }
+        ],
+        "per_level": {
+          "dev": 2,
+          "test": 12
+        }
+      },
+      "planning.blocksworld": {
+        "levels": [
+          {
+            "blocks": 3
+          },
+          {
+            "blocks": 4
+          },
+          {
+            "blocks": 5
+          },
+          {
+            "blocks": 6
+          },
+          {
+            "blocks": 7
+          }
+        ],
+        "per_level": {
+          "dev": 2,
+          "test": 14
+        }
+      },
+      "planning.blocksworld_recovery": {
+        "levels": [
+          {
+            "blocks": 4
+          },
+          {
+            "blocks": 5
+          },
+          {
+            "blocks": 6
+          },
+          {
+            "blocks": 7
+          }
+        ],
+        "per_level": {
+          "dev": 2,
+          "test": 10
+        }
+      }
+    },
+    "variants": {
+      "logic.knights": 2,
+      "logic.zebra": 2
+    }
+  },
+  "counts": {
+    "logic.knights": {
+      "dev": 8,
+      "test": 40
+    },
+    "logic.zebra": {
+      "dev": 10,
+      "test": 60
+    },
+    "planning.blocksworld": {
+      "dev": 10,
+      "test": 70
+    },
+    "planning.blocksworld_recovery": {
+      "dev": 8,
+      "test": 40
+    }
+  },
+  "files": [
+    {
+      "n": 8,
+      "path": "dev/logic.knights.gold.jsonl",
+      "sha256": "2acac697ff9b62bb4cf8c9a7de955bf350022ebb81fa7fb4a37cee22feba1c8f"
+    },
+    {
+      "n": 8,
+      "path": "dev/logic.knights.items.jsonl",
+      "sha256": "22d1271eeb82d4a2e2303466eb3a00feac1762b98ab323d15626b3e3f3e90e29"
+    },
+    {
+      "n": 16,
+      "path": "dev/logic.knights.variants.gold.jsonl",
+      "sha256": "2159ea6a172da5e0eb3ad18af7bd946542d01bdbc2649bfffb9f96156ae991a8"
+    },
+    {
+      "n": 16,
+      "path": "dev/logic.knights.variants.items.jsonl",
+      "sha256": "be100b58fd4613d4640c6a414ea66cb7ab368ed9f2ae911c6ed2838e83e01b12"
+    },
+    {
+      "n": 10,
+      "path": "dev/logic.zebra.gold.jsonl",
+      "sha256": "b461cd7bb50c049d1fed43f941aae3bc7a52323ec6854aeae26b3bb1dcb54782"
+    },
+    {
+      "n": 10,
+      "path": "dev/logic.zebra.items.jsonl",
+      "sha256": "cc17cee431c67a112d4a0d6e3e9b2db9358f51e04c947e221541742f3cc3dcba"
+    },
+    {
+      "n": 20,
+      "path": "dev/logic.zebra.variants.gold.jsonl",
+      "sha256": "b594e3d26c076a4016d68aedd8dfcd412e2b17e7fdd6e4f2cc693313dfe5d326"
+    },
+    {
+      "n": 20,
+      "path": "dev/logic.zebra.variants.items.jsonl",
+      "sha256": "0e4ad48312d6999091fa423fb5f53e415d986a68d0819e6da9181b58555dd9da"
+    },
+    {
+      "n": 10,
+      "path": "dev/planning.blocksworld.gold.jsonl",
+      "sha256": "d500417d123d3e130cc39aa84d5bf4cb02ab39042fd7f80ac259ac45f1310c72"
+    },
+    {
+      "n": 10,
+      "path": "dev/planning.blocksworld.items.jsonl",
+      "sha256": "bf6baa2a44ddec0f6d719b856c2c429943f13378c9db9b11c825ea05029099b6"
+    },
+    {
+      "n": 8,
+      "path": "dev/planning.blocksworld_recovery.gold.jsonl",
+      "sha256": "10c1df4e0dce6a2efa8adb5756cbbeb4df0a5823cc4eda8abdbfd922bf8c5f3c"
+    },
+    {
+      "n": 8,
+      "path": "dev/planning.blocksworld_recovery.items.jsonl",
+      "sha256": "c3cb7d6bf19930c81dc005192dcfe3f8e4301e343a9524ae620ec2853a2e6cde"
+    },
+    {
+      "n": 40,
+      "path": "test/logic.knights.gold.jsonl",
+      "sha256": "ac029f6e7a1fca92b1a01f5e6db7e9edc99d10c1a26cefabaf7bb55cf45bfd36"
+    },
+    {
+      "n": 40,
+      "path": "test/logic.knights.items.jsonl",
+      "sha256": "5dd8a78f95bc60ec76800a90e93a5361fbde4699bcb985918b741d66f1fb49f3"
+    },
+    {
+      "n": 80,
+      "path": "test/logic.knights.variants.gold.jsonl",
+      "sha256": "e18bc2bd46ea7913e0a7003173116e6c631fe27bda672f047f7a3b379ef76313"
+    },
+    {
+      "n": 80,
+      "path": "test/logic.knights.variants.items.jsonl",
+      "sha256": "ee9e4fd9f02b4e3eace3c642d36a91278814c142de2b3b9f1c5a099635d02140"
+    },
+    {
+      "n": 60,
+      "path": "test/logic.zebra.gold.jsonl",
+      "sha256": "c89b213f47562817975036e753cbb001566c8117c979a6bff92760903304ba28"
+    },
+    {
+      "n": 60,
+      "path": "test/logic.zebra.items.jsonl",
+      "sha256": "1bbd7e6b41d7f6891cfcba79a6c55f66899529b4c3bb04d6c6fc36f395fcf66d"
+    },
+    {
+      "n": 120,
+      "path": "test/logic.zebra.variants.gold.jsonl",
+      "sha256": "946173b0af5afe16f21ab9d643e4fd5131b1ae1d675d752cbf544ee48805eb53"
+    },
+    {
+      "n": 120,
+      "path": "test/logic.zebra.variants.items.jsonl",
+      "sha256": "fb891dae9f26fd9f291c5037349d19bf20fe639ab5246081ba03a08a3199a26b"
+    },
+    {
+      "n": 70,
+      "path": "test/planning.blocksworld.gold.jsonl",
+      "sha256": "2f2d9484c1b100c252b7210582a0390258b70bd5b59773ad9a76e72bf21b5d26"
+    },
+    {
+      "n": 70,
+      "path": "test/planning.blocksworld.items.jsonl",
+      "sha256": "dd0befa170066cf3cfc60c98fe3afa9542572e447c39228d579e696f1ae47b58"
+    },
+    {
+      "n": 40,
+      "path": "test/planning.blocksworld_recovery.gold.jsonl",
+      "sha256": "2434a1b463fb38887b58b28e09bba33cc8a975a64028b3a23ab56f4a3a9d9fd5"
+    },
+    {
+      "n": 40,
+      "path": "test/planning.blocksworld_recovery.items.jsonl",
+      "sha256": "79f99cb416719e83e8ac8ab68dedf3a1f431ee07b5b28c9abaabfe9d16f71439"
+    }
+  ],
+  "heldout_policy": "test/*.gold.jsonl may be read only by the scoring step of an approved Phase E run. Prompt templates, parsers and decoding settings are developed on dev only and frozen (prompt_version) before any test item is sent to a model.",
+  "suite": "ultron-bench-1.0-b1",
+  "suite_sha256": "9a0c21a30c1fe9815fc50d83de56ca6f14d990c8c1bc4773263c73df1ffe0a9f",
+  "versions": {
+    "logic.knights": {
+      "generator": "knights-gen-1",
+      "prompt": "knights-prompt-1"
+    },
+    "logic.zebra": {
+      "generator": "zebra-gen-1",
+      "prompt": "zebra-prompt-1"
+    },
+    "planning.blocksworld": {
+      "generator": "blocksworld-gen-1",
+      "prompt": "blocksworld-prompt-1"
+    },
+    "planning.blocksworld_recovery": {
+      "generator": "blocksworld-gen-1",
+      "prompt": "blocksworld-prompt-1"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "suite": "ultron-bench-1.0-b1",
+  "global_seed": 20261009,
+  "tasks": {
+    "logic.zebra": {
+      "levels": [
+        {"houses": 3, "attributes": 3},
+        {"houses": 3, "attributes": 4},
+        {"houses": 4, "attributes": 4},
+        {"houses": 4, "attributes": 5},
+        {"houses": 5, "attributes": 5}
+      ],
+      "per_level": {"dev": 2, "test": 12}
+    },
+    "logic.knights": {
+      "levels": [{"people": 3}, {"people": 4}, {"people": 5}, {"people": 6}],
+      "per_level": {"dev": 2, "test": 10}
+    },
+    "planning.blocksworld": {
+      "levels": [{"blocks": 3}, {"blocks": 4}, {"blocks": 5}, {"blocks": 6}, {"blocks": 7}],
+      "per_level": {"dev": 2, "test": 14}
+    },
+    "planning.blocksworld_recovery": {
+      "levels": [{"blocks": 4}, {"blocks": 5}, {"blocks": 6}, {"blocks": 7}],
+      "per_level": {"dev": 2, "test": 10}
+    }
+  },
+  "variants": {"logic.zebra": 2, "logic.knights": 2},
+  "heldout_policy": "test/*.gold.jsonl may be read only by the scoring step of an approved Phase E run. Prompt templates, parsers and decoding settings are developed on dev only and frozen (prompt_version) before any test item is sent to a model."
+}

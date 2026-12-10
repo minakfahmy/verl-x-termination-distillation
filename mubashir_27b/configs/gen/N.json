@@ -1,0 +1,17 @@
+{
+  "name": "arm-N",
+  "version": 1,
+  "arm": "N",
+  "enable_thinking": false,
+  "reasoning_effort": null,
+  "do_sample": false,
+  "temperature": null,
+  "top_p": null,
+  "top_k": null,
+  "min_p": null,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 2048,
+  "system_prompt": null,
+  "seed": 20261009,
+  "timeout_s": 900
+}

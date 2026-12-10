@@ -1,0 +1,9 @@
+{
+  "name": "fake-oracle70",
+  "backend": "fake",
+  "model_id": "ultron/fake-oracle",
+  "revision": "fake-1",
+  "chat_format": "fake-plain-1",
+  "fake": {"seed": 70, "mix": {"correct": 0.7, "incorrect": 0.2, "malformed": 0.1}},
+  "note": "CPU validation only: answers from gold for a seeded ~70% of items (plan section 8.4)."
+}

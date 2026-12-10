@@ -1,0 +1,164 @@
+{
+  "suite": "ultron-bench-1.0-b5c",
+  "global_seed": 20261010,
+  "tasks": {
+    "code.humaneval_plus": {
+      "levels": [
+        {
+          "dev": 4
+        }
+      ],
+      "per_level": {
+        "dev": 4,
+        "test": 120
+      }
+    },
+    "code.debug_mbpp": {
+      "levels": [
+        {
+          "dev": 4
+        }
+      ],
+      "per_level": {
+        "dev": 4,
+        "test": 60
+      }
+    },
+    "code.cruxeval_o": {
+      "levels": [
+        {
+          "dev": 4
+        }
+      ],
+      "per_level": {
+        "dev": 4,
+        "test": 80
+      }
+    },
+    "ground.qa": {
+      "levels": [
+        {
+          "dev": 6
+        }
+      ],
+      "per_level": {
+        "dev": 6,
+        "test": 72
+      }
+    },
+    "ground.claim": {
+      "levels": [
+        {
+          "dev": 6
+        }
+      ],
+      "per_level": {
+        "dev": 6,
+        "test": 48
+      }
+    },
+    "ground.squad2": {
+      "levels": [
+        {
+          "dev": 4
+        }
+      ],
+      "per_level": {
+        "dev": 4,
+        "test": 60
+      }
+    },
+    "tool.bfcl_simple": {
+      "levels": [
+        {
+          "dev": 3
+        }
+      ],
+      "per_level": {
+        "dev": 3,
+        "test": 40
+      }
+    },
+    "tool.bfcl_multiple": {
+      "levels": [
+        {
+          "dev": 3
+        }
+      ],
+      "per_level": {
+        "dev": 3,
+        "test": 40
+      }
+    },
+    "tool.bfcl_parallel": {
+      "levels": [
+        {
+          "dev": 3
+        }
+      ],
+      "per_level": {
+        "dev": 3,
+        "test": 40
+      }
+    },
+    "tool.bfcl_irrelevance": {
+      "levels": [
+        {
+          "dev": 3
+        }
+      ],
+      "per_level": {
+        "dev": 3,
+        "test": 40
+      }
+    },
+    "if.ifeval": {
+      "levels": [
+        {
+          "dev": 6
+        }
+      ],
+      "per_level": {
+        "dev": 6,
+        "test": 150
+      }
+    },
+    "if.json_struct": {
+      "levels": [
+        {
+          "dev": 4
+        }
+      ],
+      "per_level": {
+        "dev": 4,
+        "test": 40
+      }
+    }
+  },
+  "variants": {},
+  "heldout_policy": "test/*.gold.jsonl may be read only by the scoring step of the approved B5C run. Prompts, parsers, tool format and decoding settings are frozen (prompt_version) before any test item is sent to a model; dev items are the only ones used for CPU validation.",
+  "sources": {
+    "manifest": "data/manifests/datasets-b1.json (B1 download, pinned revisions)",
+    "sha256": {
+      "bfcl_irrelevance": "975f51c51f688649fd190078efd87081241e0a326f9114a2ea3c1ca2440d8690",
+      "bfcl_multiple": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+      "bfcl_multiple_ans": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+      "bfcl_parallel": "fad375d68295776efb63e5aa331dd884f8635e7bb50e05908113c74f14281c3c",
+      "bfcl_parallel_ans": "3af54bf04e5b7640b03a9b6a82440f52474feb24b398f94435fd2b155c7727de",
+      "bfcl_simple": "fbc37b2ad252bf9af985582e0e07b456173fe627d957491472ea9cef5fb83158",
+      "bfcl_simple_ans": "2911a2bc00df82c4f999ffa64fedb0164cb88e96212ffa5972087eb91fd496ee",
+      "cruxeval": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+      "humanevalplus": "908377f1daf28dcb36846db73a5662b2e05a9907407c2696c89ad9d3b0b04492",
+      "ifeval": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+      "mbppplus": "43dd5c25c4f976d6ca98f4475b08fcc2add43b6e480348a22a25d1a020fe5866",
+      "squad2": "3d211ad3698bd4b4d4e8131048a7d3d8a5906879b42ed85961f8da0404cfe52a"
+    },
+    "sampling": "static tasks: eligible records ordered by sha256(f'{global_seed}|{task}|{record_id}'); dev = first n_dev, test = next n_test (generators/static.py)",
+    "exclusions": {
+      "if.ifeval": "prompts with language:response_language (no langdetect on Turing): 31 of 541",
+      "tool.bfcl_*": "items whose own possible_answer fails our AST checker: simple 3, multiple 1 (of 800)",
+      "code.cruxeval_o": "none (all 800 outputs are Python literals)",
+      "code.humaneval_plus/debug_mbpp": "records whose reference solution fails its own tests in the sandbox (evaluated lazily in hash order)"
+    }
+  }
+}

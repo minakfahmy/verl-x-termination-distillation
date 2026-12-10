@@ -1,0 +1,284 @@
+{
+  "datasets": [
+    {
+      "files": [
+        {
+          "path": "raw/google/IFEval/966cd89545d6/README.md",
+          "sha256": "c3e2d7da8286ae27649f526e3153cc72f071c21a6a7702d06f09cef5f9c114f1",
+          "size": 5523,
+          "upstream_oid": "128133c9b445ee94a1e720285bb64efa162dd119",
+          "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/google/IFEval/966cd89545d6/ifeval_input_data.jsonl",
+          "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+          "size": 207111,
+          "upstream_oid": "7c875005c09550bc3fd94c7f42867f78490bc554",
+          "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl",
+          "verified_by": "git_blob_sha1"
+        }
+      ],
+      "license": "Apache-2.0",
+      "license_source": "dataset card metadata",
+      "repo": "google/IFEval",
+      "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+      "tree_sha256": "e6396be5bb3e27adc61e9ac8d8e1a66f80f4aa6ab0372194e95a49f907222eb9",
+      "use": "F instruction following (541 prompts)"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/allenai/IFBench_test/2e8a48de45ff/README.md",
+          "sha256": "c50b4a9c37dcfb64092e83f13031852e1d24521125afc587e82a38805aa5c702",
+          "size": 2870,
+          "upstream_oid": "76969720240991e9e53bc709e32db728c57711ff",
+          "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/2e8a48de45ff3bf41242f927254ca81b59ca3ae2/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "derived_jsonl": {
+            "path": "derived/allenai/IFBench_test/2e8a48de45ff/data/train-00000-of-00001.jsonl",
+            "rows": 300,
+            "sha256": "f75c887099833cfb7e4f1e2946881f870d38ccd06e2509b892d927021dd861b2"
+          },
+          "path": "raw/allenai/IFBench_test/2e8a48de45ff/data/train-00000-of-00001.parquet",
+          "sha256": "80037e4d99c39a55c1e2e7d5a863d8d9edeb5ebe136ba8c1e849f8c015027c6a",
+          "size": 94446,
+          "upstream_oid": "80037e4d99c39a55c1e2e7d5a863d8d9edeb5ebe136ba8c1e849f8c015027c6a",
+          "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/2e8a48de45ff3bf41242f927254ca81b59ca3ae2/data/train-00000-of-00001.parquet",
+          "verified_by": "lfs_sha256"
+        }
+      ],
+      "license": "ODC-BY-1.0",
+      "license_source": "dataset card body (no metadata tag); code repo github.com/allenai/IFBench is Apache-2.0",
+      "repo": "allenai/IFBench_test",
+      "revision": "2e8a48de45ff3bf41242f927254ca81b59ca3ae2",
+      "tree_sha256": "56ce055908b8ce81f80efa1dbea19091ea4e54b445b56529b28fc1ac7925bc7b",
+      "use": "F instruction following OOD anchor + harness-validity anchor (G)"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/evalplus/humanevalplus/d32357cf319e/README.md",
+          "sha256": "e3061487a668029927cde11d75c34713aed3ea5395bdafa2cf6278eeb4d28634",
+          "size": 551,
+          "upstream_oid": "44835dc5935d2492f7e7272d03d1f039e2a601e7",
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus/resolve/d32357cf319e50e9c8d8dab5ea876c72b0fd321b/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/evalplus/humanevalplus/d32357cf319e/test.jsonl",
+          "sha256": "908377f1daf28dcb36846db73a5662b2e05a9907407c2696c89ad9d3b0b04492",
+          "size": 11452868,
+          "upstream_oid": "908377f1daf28dcb36846db73a5662b2e05a9907407c2696c89ad9d3b0b04492",
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus/resolve/d32357cf319e50e9c8d8dab5ea876c72b0fd321b/test.jsonl",
+          "verified_by": "lfs_sha256"
+        }
+      ],
+      "license": "Apache-2.0",
+      "license_source": "dataset card metadata; underlying HumanEval is MIT",
+      "repo": "evalplus/humanevalplus",
+      "revision": "d32357cf319e50e9c8d8dab5ea876c72b0fd321b",
+      "tree_sha256": "62df274973ff34103258bd94aa9105dfbd97438d0697b95f2703d650939738ee",
+      "use": "B coding: generation, bug-injection base, contamination probe"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/evalplus/mbppplus/b2d74c91837c/README.md",
+          "sha256": "179a650b19c82b439f8d63d17443cddd076f315477489140013053eaa8e3eb85",
+          "size": 518,
+          "upstream_oid": "996bae1dbb2df31883deb1d4a670dcd829667b1d",
+          "url": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/b2d74c91837c3f2a20c1299ae98133cbe7cfa077/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "derived_jsonl": {
+            "path": "derived/evalplus/mbppplus/b2d74c91837c/data/test-00000-of-00001-d5781c9c51e02795.jsonl",
+            "rows": 378,
+            "sha256": "43dd5c25c4f976d6ca98f4475b08fcc2add43b6e480348a22a25d1a020fe5866"
+          },
+          "path": "raw/evalplus/mbppplus/b2d74c91837c/data/test-00000-of-00001-d5781c9c51e02795.parquet",
+          "sha256": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b",
+          "size": 1129135,
+          "upstream_oid": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b",
+          "url": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/b2d74c91837c3f2a20c1299ae98133cbe7cfa077/data/test-00000-of-00001-d5781c9c51e02795.parquet",
+          "verified_by": "lfs_sha256"
+        }
+      ],
+      "license": "Apache-2.0",
+      "license_source": "dataset card metadata; underlying MBPP is CC-BY-4.0",
+      "repo": "evalplus/mbppplus",
+      "revision": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+      "tree_sha256": "f8bbe3625d8f55d2046ae45b954041b41a8f220ad2f63f301fe5be6c5c131d4a",
+      "use": "B coding: generation (~150 sampled)"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/cruxeval-org/cruxeval/b96af0450242/README.md",
+          "sha256": "23e0189133febcb57ddb527a545d23c11a87ec4eef166bb436f7d55398e4bfd6",
+          "size": 2302,
+          "upstream_oid": "31e86978c315d6fe5d338663486e5dd746f2e30a",
+          "url": "https://huggingface.co/datasets/cruxeval-org/cruxeval/resolve/b96af0450242eb4da433032b90998f25588a5d0f/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/cruxeval-org/cruxeval/b96af0450242/test.jsonl",
+          "sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+          "size": 186873,
+          "upstream_oid": "4d16f303dce8a83e9805b96f531acee38853c443",
+          "url": "https://huggingface.co/datasets/cruxeval-org/cruxeval/resolve/b96af0450242eb4da433032b90998f25588a5d0f/test.jsonl",
+          "verified_by": "git_blob_sha1"
+        }
+      ],
+      "license": "MIT",
+      "license_source": "dataset card metadata",
+      "repo": "cruxeval-org/cruxeval",
+      "revision": "b96af0450242eb4da433032b90998f25588a5d0f",
+      "tree_sha256": "731a02f1294dd652e25a3d5a746b67d5ca475a13653135bdc416a850f7597339",
+      "use": "B coding comprehension: originals + mutated programs"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/rajpurkar/squad_v2/3ffb306f725f/README.md",
+          "sha256": "7a6726352072e8517318959fe0438d4f45880affc041ced6da3bf2e4dec94c68",
+          "size": 8916,
+          "upstream_oid": "4fc8366e136f6717d9ece75bb05adc3a07c6c6ea",
+          "url": "https://huggingface.co/datasets/rajpurkar/squad_v2/resolve/3ffb306f725f7d2ce8394bc1873b24868140c412/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "derived_jsonl": {
+            "path": "derived/rajpurkar/squad_v2/3ffb306f725f/squad_v2/validation-00000-of-00001.jsonl",
+            "rows": 11873,
+            "sha256": "3d211ad3698bd4b4d4e8131048a7d3d8a5906879b42ed85961f8da0404cfe52a"
+          },
+          "path": "raw/rajpurkar/squad_v2/3ffb306f725f/squad_v2/validation-00000-of-00001.parquet",
+          "sha256": "0560174ab095c5ac0a8c8dc8da05f1625453c45a77e4ce9cabc6947ddfdd24cb",
+          "size": 1350511,
+          "upstream_oid": "0560174ab095c5ac0a8c8dc8da05f1625453c45a77e4ce9cabc6947ddfdd24cb",
+          "url": "https://huggingface.co/datasets/rajpurkar/squad_v2/resolve/3ffb306f725f7d2ce8394bc1873b24868140c412/squad_v2/validation-00000-of-00001.parquet",
+          "verified_by": "lfs_sha256"
+        }
+      ],
+      "license": "CC-BY-SA-4.0",
+      "license_source": "dataset card metadata",
+      "repo": "rajpurkar/squad_v2",
+      "revision": "3ffb306f725f7d2ce8394bc1873b24868140c412",
+      "tree_sha256": "75125f1233fa0e15d6c60416b54f76f02f108672f253b6d521917ca305d2e861",
+      "use": "D grounding: unanswerable-question abstention anchor (validation split only)"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/BFCL_v3_irrelevance.json",
+          "sha256": "975f51c51f688649fd190078efd87081241e0a326f9114a2ea3c1ca2440d8690",
+          "size": 160114,
+          "upstream_oid": "9daeeff29ddb6ba7edb6383d42ca322a3ad0d7fe",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_irrelevance.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/BFCL_v3_multiple.json",
+          "sha256": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+          "size": 316583,
+          "upstream_oid": "83643fa853e7a29a50e7303b0279284c37dd63c8",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multiple.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/BFCL_v3_parallel.json",
+          "sha256": "fad375d68295776efb63e5aa331dd884f8635e7bb50e05908113c74f14281c3c",
+          "size": 172094,
+          "upstream_oid": "adb343e9d4139976924239026c3689ae4886ed6d",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_parallel.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/BFCL_v3_simple.json",
+          "sha256": "fbc37b2ad252bf9af985582e0e07b456173fe627d957491472ea9cef5fb83158",
+          "size": 280474,
+          "upstream_oid": "927611976758b084570299cbda641199b9368765",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_simple.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/README.md",
+          "sha256": "22234ad32a0bb921809278d01ed65e932b4e611690dfa17d1e0eb6ba74ab4e27",
+          "size": 15282,
+          "upstream_oid": "570408e04f9ac5967adc825381ad7f1bdbb73c84",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/possible_answer/BFCL_v3_multiple.json",
+          "sha256": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+          "size": 32254,
+          "upstream_oid": "1f2f1fbfd9b7c8859ef5a92d6c18b0a6b2bc2663",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multiple.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/possible_answer/BFCL_v3_parallel.json",
+          "sha256": "3af54bf04e5b7640b03a9b6a82440f52474feb24b398f94435fd2b155c7727de",
+          "size": 65905,
+          "upstream_oid": "474e53307f47d51e1fcfd73cb5e7cdbbadf48db9",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_parallel.json",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "path": "raw/gorilla-llm/Berkeley-Function-Calling-Leaderboard/61fc0608cfd8/possible_answer/BFCL_v3_simple.json",
+          "sha256": "2911a2bc00df82c4f999ffa64fedb0164cb88e96212ffa5972087eb91fd496ee",
+          "size": 60809,
+          "upstream_oid": "4985e93c8035ed012e1f38123761bc719aed146e",
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_simple.json",
+          "verified_by": "git_blob_sha1"
+        }
+      ],
+      "license": "Apache-2.0",
+      "license_source": "dataset card metadata",
+      "repo": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "revision": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+      "tree_sha256": "7e691d5e92bb3563a8c33754cb879bc6994ffc254f7a1770139f3720475de4f3",
+      "use": "E tool use: simple/multiple/parallel (AST match) + irrelevance (no-call)"
+    },
+    {
+      "files": [
+        {
+          "path": "raw/MathArena/aime_2025/c94da77eb22b/README.md",
+          "sha256": "c0538c503517a198662a8575adda395b2dfc2abe3f76f74c1a4ef952a69debaa",
+          "size": 1903,
+          "upstream_oid": "763a56030a9ec5f7f34fca391a75886eb865c0c2",
+          "url": "https://huggingface.co/datasets/MathArena/aime_2025/resolve/c94da77eb22bbd6439e62a323bec18493a421302/README.md",
+          "verified_by": "git_blob_sha1"
+        },
+        {
+          "derived_jsonl": {
+            "path": "derived/MathArena/aime_2025/c94da77eb22b/data/train-00000-of-00001.jsonl",
+            "rows": 30,
+            "sha256": "dfd17f4f951289a21460ec8a2d11824143321c2008dfadacf581ab07e9beb7ea"
+          },
+          "path": "raw/MathArena/aime_2025/c94da77eb22b/data/train-00000-of-00001.parquet",
+          "sha256": "9f9066ff48ad2e31f9bf1b1ac6d5e80693195f987985f2859f89dd25ffa51c2d",
+          "size": 14313,
+          "upstream_oid": "9f9066ff48ad2e31f9bf1b1ac6d5e80693195f987985f2859f89dd25ffa51c2d",
+          "url": "https://huggingface.co/datasets/MathArena/aime_2025/resolve/c94da77eb22bbd6439e62a323bec18493a421302/data/train-00000-of-00001.parquet",
+          "verified_by": "lfs_sha256"
+        }
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "license_source": "dataset card metadata and body",
+      "repo": "MathArena/aime_2025",
+      "restrictions": "Non-commercial use only. Must be dropped if ULTRON is used commercially.",
+      "revision": "c94da77eb22bbd6439e62a323bec18493a421302",
+      "tree_sha256": "293d6265fdee6787cd2aef3754a16e54623cc8e0b2c1163d2472e1259ce4623b",
+      "use": "A reasoning: AIME 2025 anchor (30), contamination-flagged (published Feb 2025, before model release)"
+    }
+  ],
+  "fetched_unix": 1791568291,
+  "spec": "configs/datasets/b1.json",
+  "spec_sha256": "5269706ea315e0aea425c4e8a79a890286d83d9deb95354f886970218f736bf2"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "arm-T",
+  "version": 2,
+  "arm": "T",
+  "enable_thinking": true,
+  "reasoning_effort": "low",
+  "do_sample": true,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 4096,
+  "system_prompt": null,
+  "seed": 20261009,
+  "timeout_s": 3600
+}

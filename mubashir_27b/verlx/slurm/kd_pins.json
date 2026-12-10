@@ -1,0 +1,15 @@
+{
+ "_note": "Exact package versions of the GPU environment the KD jobs were qualified on. Enforced by slurm/kd_pins.py in kd_preflight (review 5ea60e18 M1). Change only with a new J-C0.",
+ "python": "3.11.12",
+ "packages": {
+  "torch": "2.14.0",
+  "transformers": "5.17.0",
+  "peft": "0.21.0",
+  "safetensors": "0.8.0",
+  "bitsandbytes": "0.50.2",
+  "accelerate": "1.15.0",
+  "flash-linear-attention": "0.5.2",
+  "causal-conv1d": "1.7.0",
+  "einops": "0.8.1"
+ }
+}
