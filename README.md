@@ -368,13 +368,9 @@ These are planned; none is completed:
 
 Authors' original commit histories are in their own repositories (linked above and in [`CONTRIBUTORS.md`](CONTRIBUTORS.md)). Each author's commits are in their own repository. Teammates are welcome to open pull requests here. No commit is attributed to anyone who did not make it.
 
-## 12. Licensing, attribution and AI assistance
-- **This repository:** Apache-2.0 ([`LICENSE`](LICENSE)). It covers the 27B implementation in `mubashir_27b/` and the team documentation written by the team lead. Bundled third-party code is listed in `mubashir_27b/verlx/THIRD_PARTY_NOTICES.md`.
-- **Teammates' code is not copied here.** It lives in each author's own repository (linked in §5 and [`CONTRIBUTORS.md`](CONTRIBUTORS.md)). Those repositories do not yet declare a licence, so their authors keep all rights. Their findings are summarised here with attribution and their sources.
-- **Teammates' models** will be linked from their own Hugging Face accounts when they publish them. No teammate weights are redistributed.
-- **Data:** MBPP, MBPP+, CodeContests (CC-BY-4.0) and CodeSearchNet are public benchmarks under their own licences. No sealed or held-out evaluation material is included.
+## 12. AI assistance
+
 - **AI assistance:**
   - AI coding assistants were used, under the team lead's direction and review, to develop the 27B code and to draft this documentation from the members' own code and reports.
-  - The course-required AI-use disclosure for the whole project is in the final report (Appendix K). Each teammate's tool use is described in their own reports.
 
 *Selected references:* Hinton et al. (2015); Kim & Rush (2016); Zelikman et al. (2022, STaR); Muennighoff et al. (2025, s1); Austin et al. (2021, MBPP); Li et al. (2022, CodeContests); Liu et al. (2023, EvalPlus); Hu et al. (2022, LoRA); Dettmers et al. (2023, QLoRA). Full bibliography in the final report.
