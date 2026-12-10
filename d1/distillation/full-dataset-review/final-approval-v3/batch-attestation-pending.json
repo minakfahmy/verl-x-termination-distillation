@@ -1,0 +1,175 @@
+{
+  "review_packet_sha256": "915c4865db7e6c9ce36e9aa9fd0c810a0e8b9848e5402aa3f3dfe66f4fb01c3b",
+  "reviewer": "",
+  "approval_reference": "",
+  "batches": [
+    {
+      "batch": "train-1",
+      "scope_sha256": "6726273f8d4a776faa98c7cbfd1842ae625a08257a00808b17c66dcdbd92df4d",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: anagrams",
+      "semantic_overlap_evidence": "Screened all 20 pilot tasks. Automated flags: [['Mbpp/19', 'possible_pilot_semantic_overlap'], ['Mbpp/62', 'possible_pilot_semantic_overlap']]. Semantic judgment pending. Recommend distinct. Groups distinct strings by character multiset, unlike boolean duplicate detection or a numeric minimum."
+    },
+    {
+      "batch": "exception-wrap",
+      "scope_sha256": "a628bdc047e35b07be9415a23b18809f3df780878e192873767f181a66211ae4",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-prune_empty_node",
+      "scope_sha256": "14e5508e106a0ca9017255893f3df0274e8f088ef74a3bd5ac5e0a1906079b0c",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-2",
+      "scope_sha256": "58277fbb312130b72a64450e7d6ac11fd793885d7cd0ffe12d586f4685275e5d",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-dict_factory",
+      "scope_sha256": "33962399f01b9c7c71ba779880dfeb91daa69d5babf0b92d9bfc1448b7efbcaf",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-is_autosomal",
+      "scope_sha256": "4a46f1cb40cacf67e760addf78a386c2f518dbc146569a11d618fcb57ea73339",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-3",
+      "scope_sha256": "7d6b8b7055a2b51fc0d22a4048993624e521824a17c23b99b77b368daa4796cf",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: get_protein_group_content",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-max_interval_intersec",
+      "scope_sha256": "de5d6096838468361e42ffb65eab55c2010f0cc2798bf640d4bb9c861abb165e",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "Screened all 20 pilot tasks. Automated flags: [['Mbpp/62', 'possible_pilot_semantic_overlap']]. Semantic judgment pending. Recommend distinct. Computes overlap depth and a coordinate; Mbpp/62 computes a list minimum."
+    },
+    {
+      "batch": "exception-write_graph",
+      "scope_sha256": "4aee818ba373127a003c29b839aaca3d72c3d240c77bc76ceca4adab01c69d7c",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-distance_to_end",
+      "scope_sha256": "8c2e69e8001e5ed5096c4eaa2bf1b2d66eb358e1ca0dd19cf5bc0b203964f75b",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-absolute_abundance",
+      "scope_sha256": "77d1798e0f7bef25c73269792273a287eaa7437bb9e84eb390200d7133779fc2",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "Screened all 20 pilot tasks. Automated flags: [['Mbpp/66', 'possible_pilot_semantic_overlap']]. Semantic judgment pending. Recommend distinct. Computes sample percentages and remainders; Mbpp/66 counts positive elements."
+    },
+    {
+      "batch": "validation-1",
+      "scope_sha256": "51ea09d4daafb83af3c3e484c30d6b5e427141642223420fbcca769644046b70",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: is_child_uri, histogram, sample",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-execute",
+      "scope_sha256": "02edc22601d9e27e7d6937ae242295f294171f126f99dfba89641595a098519b",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-4",
+      "scope_sha256": "55b298a1950d3289a1d40bd1e16cdd258f29cfd91d449a053d6324e1803ba487",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: select_nodeids, val_to_mrc",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-5",
+      "scope_sha256": "370b5751fbef29d831e91452e81ec7bda40bc4218d8cc2072a7853d03d19a781",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: daysInYear, setTabURLs",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "exception-split_extension",
+      "scope_sha256": "35502e14aeffedf77419836f5723c14fcc470f92bed1baaf5b5532724344a12f",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-6",
+      "scope_sha256": "1c20436adeabcbc83b903e92061f3e8075e8e6783dd264e64f18834ecdbb29f6",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: find_snapshot_schedule_id, get_location_id, pad",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-7",
+      "scope_sha256": "602ac535200c82f5603118bdfb540aa6632dac2a583dcf1b317818cd7e826751",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 25 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: parse_mtl, tee, time_column_index, getSelectedTab",
+      "semantic_overlap_evidence": "Screened all 20 pilot tasks. Automated flags: [['Mbpp/62', 'possible_pilot_semantic_overlap']]. Semantic judgment pending. Recommend distinct. Computes a rounded grid offset; Mbpp/62 finds a list minimum."
+    },
+    {
+      "batch": "exception-get_volumes_from",
+      "scope_sha256": "1f144bc3c5216e7a32dd1b0af4046b1c1fc217a1dae4d73116cb4d042187ad17",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 1 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Prompt bytes unchanged from v2. Confirm the exact contracts in this scope.",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    },
+    {
+      "batch": "train-8",
+      "scope_sha256": "dbbe3c2866b227af47df79d04874ebfa5feda96b8176a92bc523b581420534b4",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 15 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: print_tree_recursive, get_instance_volumes",
+      "semantic_overlap_evidence": "Screened all 20 pilot tasks. Automated flags: [['Mbpp/66', 'possible_pilot_semantic_overlap']]. Semantic judgment pending. Recommend distinct. Serializes a regression tree; Mbpp/66 counts positive elements."
+    },
+    {
+      "batch": "validation-2",
+      "scope_sha256": "18dfea5ebb2af2db87ec741445155c791303105e3d60dbb81834ab7b6ac18bf2",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source and notice hashes for 14 rows in approval-evidence.json. Confirm root and file-level coverage and retain applicable pinned notices; archive checks cover exported paths.",
+      "prompt_quality_evidence": "Check these changed contracts against decision-sheet.md and change-evidence.json: permission_check, split_namespace, get_shared_secret",
+      "semantic_overlap_evidence": "All rows screened against the frozen 20-task pilot with no automated flags. Confirm semantic separation alongside the split and duplicate checks."
+    }
+  ]
+}

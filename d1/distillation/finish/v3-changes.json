@@ -1,0 +1,92 @@
+{
+  "anagrams": {
+    "description": "Group distinct strings by identical multisets of characters, with case significant. Remove duplicate words before grouping. Return only groups containing at least two distinct words, as a list of lists. Group and member ordering is unspecified.",
+    "reason": "Pinned source deduplicates and drops singleton groups."
+  },
+  "pairwise": {
+    "description": "Accept a string. If it starts with an opening brace and contains a closing brace, return the text inside the first brace pair and the remaining text as a tuple. Otherwise return a tuple of the empty string and the original string.",
+    "reason": "Replace the validation adjacency generator with a distinct Clark-notation parser. Keep training this_and_prev, task csn-python-v2-7c0146946c032336107b52fd230477f78516e35302299d2745d54b6c884c7ca1.",
+    "replacement": "split_namespace"
+  },
+  "get_protein_group_content": {
+    "description": "Accept pgmap as an ordered mapping of protein identifiers to nonempty mappings of peptide identifiers to nonempty lists of PSM records. Each record has numeric score at index 1, evidence level at 2, and coverage at 3. For each protein in mapping order, return a list row with 0, master, protein identifier, number of peptides, total number of PSMs, sum of PSM scores, first PSM coverage, and first PSM evidence level, in that order. Use the first record of the first peptide in mapping order.",
+    "reason": "Correct the docstring's conflicting output schema using the eight actual source fields."
+  },
+  "select_nodeids": {
+    "description": "Accept an object with nodeids() returning IDs in order and ep(id) returning a record with iv, pred and label attributes. Return a list of IDs whose attributes equal all corresponding non-None filters. A None filter imposes no restriction. No external package is required.",
+    "reason": "Source uses only two object methods and three record attributes."
+  },
+  "val_to_mrc": {
+    "description": "Convert code to str, right-pad with spaces to at least three characters without truncating, then append the literal string '   L ' followed by val formatted as a string. Return the result.",
+    "reason": "Specify the exact pinned MARC control-field rendering."
+  },
+  "setTabURLs": {
+    "description": "Accept a finite tree represented by an iterable of tab objects with linkURL, storeID and children attributes. Traverse in preorder. For each falsey linkURL assign webTranslator.linkTo(tab.storeID); leave truthy values unchanged. Recurse into each tab's children. Mutate tab objects and return None. The translator is a caller-supplied object; no package or network access is needed.",
+    "reason": "Use only the exact attributes and translator method in source."
+  },
+  "buff_internal_eval": {
+    "description": "Accept a positive integer year or a date-like object with an integer year attribute. Restrict inputs to years that are not multiples of 100. Return 366 when the year is divisible by four and 365 otherwise.",
+    "reason": "Replace external BUFF model scoring with a local calendar task, narrowed to avoid the pinned implementation's century limitation.",
+    "replacement": "daysInYear"
+  },
+  "sign_tx": {
+    "description": "Accept a string and an integer block size bits between 1 and 255. Let n be the block size minus the remainder of the string length divided by the block size. Append n copies of the character with code point n and return the padded string. An already aligned string receives an entire block of padding.",
+    "reason": "Replace the transaction-signing dependency and conflicting return documentation with pinned, self-contained string padding.",
+    "replacement": "pad"
+  },
+  "get_location_id": {
+    "description": "Accept a supplied manager test double whose client mapping has a 'Location_Datacenter' entry. That entry exposes getDatacenters(mask=...) and returns ordered dict records containing name and id. Call it once with mask='mask[longName,id,name]'. Return the id of the first record whose name equals location. Raise ValueError if there is no match. No network access or real service client is needed.",
+    "reason": "Specify the exact mocked lookup interface and failure behavior."
+  },
+  "find_snapshot_schedule_id": {
+    "description": "Accept a dict with a schedules key holding ordered dictionaries. A schedule may lack type; when present, type is a dictionary that may lack keyname. Return id from the first schedule whose type.keyname equals snapshot_schedule_keyname. Matching schedules always have id. Raise ValueError when no match exists.",
+    "reason": "Use the pinned dictionary schema without external service calls."
+  },
+  "samtoolsMpileup": {
+    "description": "Accept str or UTF-8 bytes containing simple material records. Read whitespace-separated lines; ignore lines with fewer than two tokens and unrecognized first tokens. A newmtl line starts a dict with newmtl set to the second token and map_Kd and Kd initially None. Set map_Kd to its second token and Kd to a list of floats for all tokens after Kd. Assume these properties only occur after newmtl. Return material dicts in input order.",
+    "reason": "Replace the external samtools wrapper with an inert text parser.",
+    "replacement": "parse_mtl"
+  },
+  "vcfutilsConsensus": {
+    "description": "Accept a real number time and a list of at least two increasing, equally spaced real times. Compute the interval as the difference between the first two entries and return int(round((time - first_time) / interval + 0.5)) using Python rounding. Do not clamp to the list bounds.",
+    "reason": "Replace the external command pipeline with exact pinned arithmetic and explicit rounding.",
+    "replacement": "time_column_index"
+  },
+  "getSelectedTab": {
+    "description": "Accept a finite tree of tabs with children and pre-populated string linkURL attributes, and an object with a string path attribute that omits the leading slash. Seek an exact match to '/' plus path in depth-first preorder. If none, choose the first tab with a matching URL path prefix after adding a trailing slash to its linkURL if absent, considering longer raw linkURL strings first and breaking ties in preorder. Return None if unmatched. Do not change the tabs or call any setup function.",
+    "reason": "State the pinned traversal and prefix protocol without requiring prior setTabURLs calls."
+  },
+  "get_instance_volumes": {
+    "description": "Accept a dictionary. If it contains Mounts, iterate its mount records in order. Use each Destination as key and Source as value, except that when check_names is true use a truthy Name in preference to Source. Later records with the same key win. If Mounts is absent, return the truthy Volumes mapping directly, or an empty dict if missing or falsey. No Docker access is needed.",
+    "reason": "Supply the exact pinned mapping contract and fallback."
+  },
+  "print_tree_recursive": {
+    "description": "Return text for a finite regression tree using a supplied object with node_count, feature, weighted_n_node_samples, n_node_samples, threshold, value, children_left, and children_right. Restrict max_n_classes to 1. Index arrays by node_index. When starting at node zero, prepend node_count and a newline. For feature >= 0 emit 'b INDEX FEATURE WEIGHT COUNT THRESHOLD' and a newline, formatting WEIGHT to four fixed decimals and THRESHOLD in scientific notation with five digits after the decimal. FEATURE is its index or attribute_names[feature]. For feature < 0 emit 'l INDEX VALUE WEIGHT COUNT' and a newline; VALUE is value[node_index][0][0] converted to str. Visit positive child indices recursively, left first. Return the full string without file I/O.",
+    "reason": "Narrow to the pinned regression branch, eliminating the array argmax dependency."
+  },
+  "histogram": {
+    "description": "Accept an iterable and optionally a bin_function that is None or a callable that evaluates to True. Apply that callable before counting. Assume counted keys are hashable and mutually orderable. Return (key, count) tuples in a list. For mode 0 sort by increasing key; for mode 1 sort by decreasing count, breaking ties by decreasing key. Empty input returns an empty list.",
+    "reason": "Match pinned sort and callable truthiness behavior."
+  },
+  "to_triplets": {
+    "description": "Accept two nonempty slash-delimited path strings in the same leading-slash convention. Strip trailing slashes from both. Return whether the trimmed child path starts with the trimmed parent path followed by a slash. An equal path does not count as a child, and a partial component match does not count.",
+    "reason": "Replace the ambiguous validation grouping prompt, whose flat-list path overlaps training chunking tasks, with a local path ancestry predicate.",
+    "replacement": "is_child_uri"
+  },
+  "sample": {
+    "description": "Accept a field object supporting indexing and ravel(), and assume ravel returns an indexable object with ravel(). If inds is not None, index field.ravel() by inds; otherwise if slicer is not None, take field[slicer].ravel(); otherwise use field. If flat is true call ravel() on that result before returning it. Assume each accessed value supports the invoked operations. No third-party import is required.",
+    "reason": "Specify source precedence and the object protocol."
+  },
+  "permission_check": {
+    "description": "Accept data with data['sender']['id'] and a mapping from permission names to containers of user IDs. If permissions is truthy use it. Otherwise, if command is truthy and has a permissions attribute use that attribute; if it lacks the attribute return True. If neither input is truthy raise RuntimeError. Return whether the sender ID belongs to any listed permission present in the mapping. Use plain supplied data and no external service.",
+    "reason": "Specify the pure in-memory permission test, defaults and error case."
+  },
+  "tee": {
+    "description": "On a POSIX system, accept arguments for subprocess.Popen for a trusted local command in text mode. Callers do not supply stdout or stderr. Capture those streams separately, echo output to the matching terminal stream while the process runs, and flush after each echo. Drain both streams after exit and return a tuple of the accumulated stdout and stderr strings. A nonzero exit status by itself does not raise an exception. Use only the standard library.",
+    "reason": "Define the platform, text-mode requirement, side effects, and return contract for the pinned standard-library wrapper."
+  },
+  "get_shared_secret": {
+    "description": "Accept a private-key object whose repr is a hexadecimal scalar and a public-key object exposing point(). The point supports multiplication by an integer scalar; the result exposes an integer x() coordinate between zero and 2**256 - 1. Return that coordinate as a 64-character lower-case hexadecimal string with leading zeros. Use the supplied point operations; no cryptographic library import is required.",
+    "reason": "State the exact caller-supplied numeric protocol and output format from the pinned function."
+  }
+}

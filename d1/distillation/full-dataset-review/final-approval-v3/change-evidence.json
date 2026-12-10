@@ -1,0 +1,273 @@
+{
+  "binding": {
+    "previous_packet_sha256": "393e2e3d3604dc8dfecdc6c539c0c7c97bcffb3a1e558fdc2674cdd192d941a9",
+    "plan_sha256": "c0fade35c6c6f006e3f0815e053aa48eeec26d8a2e38c58e0049942d505ec263"
+  },
+  "rows": {
+    "anagrams": {
+      "source_url": "https://github.com/jilljenn/tryalgo/blob/89a4dd9655e7b6b0a176f72b4c60d0196420dfe1/tryalgo/anagrams.py#L9-L32",
+      "source_sha256": "292d0caede4fec254fa2787d7534b17bdfd68a6303ae5ba7ec58730e9fa67494",
+      "span": "def anagrams(w):\n    \"\"\"group a list of words into anagrams\n\n    :param w: list of strings\n    :returns: list of lists\n\n    :complexity:\n        :math:`O(n k \\log k)` in average, for n words of length at most k.\n        :math:`O(n^2 k \\log k)` in worst case due to the usage of a dictionary.\n    \"\"\"\n    w = list(set(w))             # remove duplicates\n    d = {}                       # group words according to some signature\n    for i in range(len(w)):\n        s = ''.join(sorted(w[i]))  # signature\n        if s in d:\n            d[s].append(i)\n        else:\n            d[s] = [i]\n    # -- extract anagrams\n    answer = []\n    for s in d:\n        if len(d[s]) > 1:          # ignore words without anagram\n            answer.append([w[i] for i in d[s]])\n    return answer"
+    },
+    "pairwise": {
+      "source_url": "https://github.com/mar10/wsgidav/blob/cec0d84222fc24bea01be1cea91729001963f172/wsgidav/util.py#L373-L384",
+      "source_sha256": "e54a9ce0f3a39eb8bf5ec05795db4a3f4d9b50d7b9f9e50fbd348c0121df6410",
+      "span": "def split_namespace(clarkName):\n    \"\"\"Return (namespace, localname) tuple for a property name in Clark Notation.\n\n    Namespace defaults to ''.\n    Example:\n    '{DAV:}foo'  -> ('DAV:', 'foo')\n    'bar'  -> ('', 'bar')\n    \"\"\"\n    if clarkName.startswith(\"{\") and \"}\" in clarkName:\n        ns, localname = clarkName.split(\"}\", 1)\n        return (ns[1:], localname)\n    return (\"\", clarkName)",
+      "reserve": {
+        "source_sha256": "e54a9ce0f3a39eb8bf5ec05795db4a3f4d9b50d7b9f9e50fbd348c0121df6410",
+        "root_notices": [
+          {
+            "url": "https://github.com/mar10/wsgidav/blob/cec0d84222fc24bea01be1cea91729001963f172/LICENSE",
+            "sha256": "a95c307807f8f5b404301b593b26b41d387982120f5683187c24247084081127",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "5575a7aca09c6c66a0be55a197aeda9930dcf5acd599d77bd8e1c4ac514dfeca",
+            "pinned_text": "The MIT License\r\n\r\nCopyright (c) 2009-2019 Martin Wendt, (Original PyFileServer (c) 2005 Ho Chun Wei)\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in\r\nall copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\r\nTHE SOFTWARE.\r\n",
+            "archived_text": "The MIT License\n\nCopyright (c) 2009-2019 Martin Wendt, (Original PyFileServer (c) 2005 Ho Chun Wei)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+            "whitespace_normalized_equal": true,
+            "diff_archive_to_pinned": []
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/mar10/wsgidav/zip/cec0d84222fc24bea01be1cea91729001963f172",
+          "archive_sha256": "ddfe7ecfa83785361f75ed0d0b1e6541b4ec0c2fd162c0778021678ed0778a55"
+        },
+        "source_path": "wsgidav/util.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "get_protein_group_content": {
+      "source_url": "https://github.com/glormph/msstitch/blob/ded7e5cbd813d7797dc9d42805778266e59ff042/src/app/actions/mslookup/proteingrouping.py#L180-L200",
+      "source_sha256": "b23f8e5fa1ea71f6475a52945528d944767c50505377731936987a6b05f7b9d5",
+      "span": "def get_protein_group_content(pgmap, master):\n    \"\"\"For each master protein, we generate the protein group proteins\n    complete with sequences, psm_ids and scores. Master proteins are included\n    in this group.\n\n    Returns a list of [protein, master, pep_hits, psm_hits, protein_score],\n    which is ready to enter the DB table.\n    \"\"\"\n    # first item (0) is only a placeholder so the lookup.INDEX things get the\n    # correct number. Would be nice with a solution, but the INDEXes were\n    # originally made for mzidtsv protein group adding.\n    pg_content = [[0, master, protein, len(peptides), len([psm for pgpsms in\n                                                           peptides.values()\n                                                           for psm in pgpsms]),\n                   sum([psm[1] for pgpsms in peptides.values()\n                        for psm in pgpsms]),  # score\n                   next(iter(next(iter(peptides.values()))))[3],  # coverage\n                   next(iter(next(iter(peptides.values()))))[2],  # evid level\n                   ]\n                  for protein, peptides in pgmap.items()]\n    return pg_content"
+    },
+    "select_nodeids": {
+      "source_url": "https://github.com/delph-in/pydelphin/blob/7bd2cd63ab7cf74803e1d6547b9ebc014b382abd/delphin/mrs/query.py#L12-L37",
+      "source_sha256": "1c04d8b6d5ab7ca377be8e60e9ec1e1033d26b22e5185ee7f50d54ce9f37d078",
+      "span": "def select_nodeids(xmrs, iv=None, label=None, pred=None):\n    \"\"\"\n    Return the list of matching nodeids in *xmrs*.\n\n    Nodeids in *xmrs* match if their corresponding\n    :class:`~delphin.mrs.components.ElementaryPredication` object\n    matches its `intrinsic_variable` to *iv*, `label` to *label*,\n    and `pred` to *pred*. The *iv*, *label*, and *pred* filters are\n    ignored if they are `None`.\n\n    Args:\n        xmrs (:class:`~delphin.mrs.xmrs.Xmrs`): semantic structure to\n            query\n        iv (str, optional): intrinsic variable to match\n        label (str, optional): label to match\n        pred (str, :class:`~delphin.mrs.components.Pred`, optional):\n            predicate to match\n    Returns:\n        list: matching nodeids\n    \"\"\"\n    def datamatch(nid):\n        ep = xmrs.ep(nid)\n        return ((iv is None or ep.iv == iv) and\n                (pred is None or ep.pred == pred) and\n                (label is None or ep.label == label))\n    return list(filter(datamatch, xmrs.nodeids()))"
+    },
+    "val_to_mrc": {
+      "source_url": "https://github.com/WebarchivCZ/WA-KAT/blob/16d064a3a775dc1d2713debda7847ded52dd2a06/src/wa_kat/convertors/mrc.py#L116-L133",
+      "source_sha256": "cdb218a6b4e85219f413d070535f8a9055976e34333d6c9b8f778e60635fa5cd",
+      "span": "def val_to_mrc(code, val):\n    \"\"\"\n    Convert one single `val` to MRC.\n\n    This function may be used for control fields in MARC records.\n\n    Args:,\n        code (str): Code of the field.\n        val (str): Value of the field.\n\n    Returns:\n        str: Correctly padded MRC line with field.\n    \"\"\"\n    code = str(code)\n    if len(code) < 3:\n        code += (3 - len(code)) * \" \"\n\n    return \"%s   L %s\" % (code, val)"
+    },
+    "setTabURLs": {
+      "source_url": "https://github.com/twisted/mantissa/blob/53e5502aba23ce99be78b27f923a276593033fe8/xmantissa/webnav.py#L147-L162",
+      "source_sha256": "005f7d350fbc7581400895ae4c9279341f61fe1954e0fd066f03c65de2be34a7",
+      "span": "def setTabURLs(tabs, webTranslator):\n    \"\"\"\n    Sets the C{linkURL} attribute on each L{Tab} instance\n    in C{tabs} that does not already have it set\n\n    @param tabs: sequence of L{Tab} instances\n    @param webTranslator: L{xmantissa.ixmantissa.IWebTranslator}\n                          implementor\n\n    @return: None\n    \"\"\"\n\n    for tab in tabs:\n        if not tab.linkURL:\n            tab.linkURL = webTranslator.linkTo(tab.storeID)\n        setTabURLs(tab.children, webTranslator)"
+    },
+    "buff_internal_eval": {
+      "source_url": "https://github.com/bitesofcode/projex/blob/d31743ec456a41428709968ab11a2cf6c6c76247/projex/dates.py#L149-L168",
+      "source_sha256": "7c0ebc7c0ec93955b7564d1e7842ea4dab35320dc15a2e545829715d5fa29ebb",
+      "span": "def daysInYear(date):\n    \"\"\"\n    Returns the number of days in the year for the given date.\n    \n    :param      date | <datetime.date> || <int>\n    \n    :return     <int>\n    \"\"\"\n    # map from Qt information\n    if type(date).__name__ in ('QDate', 'QDateTime', 'QTime'):\n        date = date.toPython()\n\n    if type(date) != int:\n        year = date.year\n    else:\n        year = date\n\n    if not year % 4:\n        return 366\n    return 365",
+      "reserve": {
+        "source_sha256": "7c0ebc7c0ec93955b7564d1e7842ea4dab35320dc15a2e545829715d5fa29ebb",
+        "root_notices": [
+          {
+            "url": "https://github.com/bitesofcode/projex/blob/d31743ec456a41428709968ab11a2cf6c6c76247/LICENSE.md",
+            "sha256": "7fd165a3cd0b8a47aa28e46be503659e73742d3e5fd4b325d9782e0999687638",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "b071e90da001748645a73666baf28afa79038071dc62eb5f16247b25047e9603",
+            "pinned_text": "The MIT License (MIT)\r\n=====================\r\n\r\nCopyright (C) 2011-2016 Bites of Code\r\n\r\nPermission is hereby granted, free of charge, to any person\r\nobtaining a copy of this software and associated documentation\r\nfiles (the \u201cSoftware\u201d), to deal in the Software without\r\nrestriction, including without limitation the rights to use,\r\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the\r\nSoftware is furnished to do so, subject to the following\r\nconditions:\r\n\r\nThe above copyright notice and this permission notice shall be\r\nincluded in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\r\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\r\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\r\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\r\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\r\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\r\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\r\nOTHER DEALINGS IN THE SOFTWARE.\r\n",
+            "archived_text": "The MIT License (MIT)\n=====================\n\nCopyright (C) 2011-2016 Bites of Code\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \u201cSoftware\u201d), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n",
+            "whitespace_normalized_equal": true,
+            "diff_archive_to_pinned": []
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/bitesofcode/projex/zip/d31743ec456a41428709968ab11a2cf6c6c76247",
+          "archive_sha256": "9237fc53884785b626b652f9e1aa49f9c2e2694cd44515733a416cf4ba0db3f0"
+        },
+        "source_path": "projex/dates.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "sign_tx": {
+      "source_url": "https://github.com/bitesofcode/projex/blob/d31743ec456a41428709968ab11a2cf6c6c76247/projex/security.py#L228-L238",
+      "source_sha256": "7c9f5a47594abe12ad895ff8abe8c7ed41229dff6a9a09e4cdaacec2995eab01",
+      "span": "def pad(text, bits=32):\n    \"\"\"\n    Pads the inputted text to ensure it fits the proper block length\n    for encryption.\n    \n    :param      text | <str>\n                bits | <int>\n    \n    :return     <str>\n    \"\"\"\n    return text + (bits - len(text) % bits) * chr(bits - len(text) % bits)",
+      "reserve": {
+        "source_sha256": "7c9f5a47594abe12ad895ff8abe8c7ed41229dff6a9a09e4cdaacec2995eab01",
+        "root_notices": [
+          {
+            "url": "https://github.com/bitesofcode/projex/blob/d31743ec456a41428709968ab11a2cf6c6c76247/LICENSE.md",
+            "sha256": "7fd165a3cd0b8a47aa28e46be503659e73742d3e5fd4b325d9782e0999687638",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "b071e90da001748645a73666baf28afa79038071dc62eb5f16247b25047e9603",
+            "pinned_text": "The MIT License (MIT)\r\n=====================\r\n\r\nCopyright (C) 2011-2016 Bites of Code\r\n\r\nPermission is hereby granted, free of charge, to any person\r\nobtaining a copy of this software and associated documentation\r\nfiles (the \u201cSoftware\u201d), to deal in the Software without\r\nrestriction, including without limitation the rights to use,\r\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the\r\nSoftware is furnished to do so, subject to the following\r\nconditions:\r\n\r\nThe above copyright notice and this permission notice shall be\r\nincluded in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\r\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\r\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\r\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\r\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\r\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\r\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\r\nOTHER DEALINGS IN THE SOFTWARE.\r\n",
+            "archived_text": "The MIT License (MIT)\n=====================\n\nCopyright (C) 2011-2016 Bites of Code\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \u201cSoftware\u201d), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n",
+            "whitespace_normalized_equal": true,
+            "diff_archive_to_pinned": []
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/bitesofcode/projex/zip/d31743ec456a41428709968ab11a2cf6c6c76247",
+          "archive_sha256": "9237fc53884785b626b652f9e1aa49f9c2e2694cd44515733a416cf4ba0db3f0"
+        },
+        "source_path": "projex/security.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "get_location_id": {
+      "source_url": "https://github.com/softlayer/softlayer-python/blob/9f181be08cc3668353b05a6de0cb324f52cff6fa/SoftLayer/managers/storage_utils.py#L91-L104",
+      "source_sha256": "95d77dbbb8b409ad4fcba99d5e3a93e83ebd78b36fcc050130ffdd8465c1a333",
+      "span": "def get_location_id(manager, location):\n    \"\"\"Returns location id\n\n    :param manager: The storage manager which calls this function.\n    :param location: Datacenter short name\n    :return: Returns location id\n    \"\"\"\n    loc_svc = manager.client['Location_Datacenter']\n    datacenters = loc_svc.getDatacenters(mask='mask[longName,id,name]')\n    for datacenter in datacenters:\n        if datacenter['name'] == location:\n            location = datacenter['id']\n            return location\n    raise ValueError('Invalid datacenter name specified.')"
+    },
+    "find_snapshot_schedule_id": {
+      "source_url": "https://github.com/softlayer/softlayer-python/blob/9f181be08cc3668353b05a6de0cb324f52cff6fa/SoftLayer/managers/storage_utils.py#L409-L422",
+      "source_sha256": "95d77dbbb8b409ad4fcba99d5e3a93e83ebd78b36fcc050130ffdd8465c1a333",
+      "span": "def find_snapshot_schedule_id(volume, snapshot_schedule_keyname):\n    \"\"\"Find the snapshot schedule ID for the given volume and keyname\n\n    :param volume: The volume for which the snapshot ID is desired\n    :param snapshot_schedule_keyname: The keyname of the snapshot schedule\n    :return: Returns an int value indicating the volume's snapshot schedule ID\n    \"\"\"\n    for schedule in volume['schedules']:\n        if 'type' in schedule and 'keyname' in schedule['type']:\n            if schedule['type']['keyname'] == snapshot_schedule_keyname:\n                return schedule['id']\n\n    raise ValueError(\"The given snapshot schedule ID was not found for \"\n                     \"the given storage volume\")"
+    },
+    "samtoolsMpileup": {
+      "source_url": "https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/trimesh/exchange/wavefront.py#L16-L59",
+      "source_sha256": "95f6d0f5478449c16db3e9657da0e43741ef71d13a4d16d887d2a447196dfc79",
+      "span": "def parse_mtl(mtl):\n    \"\"\"\n    Parse a loaded MTL file.\n\n    Parameters\n    -------------\n    mtl : str or bytes\n      Data from an MTL file\n\n    Returns\n    ------------\n    mtllibs : list of dict\n      Each dict has keys: newmtl, map_Kd, Kd\n    \"\"\"\n    # decode bytes if necessary\n    if hasattr(mtl, 'decode'):\n        mtl = mtl.decode('utf-8')\n\n    mtllib = None\n    mtllibs = []\n\n    # use universal newline splitting\n    for line in str.splitlines(str(mtl).strip()):\n        # clean leading/trailing whitespace and split\n        line_split = line.strip().split()\n        # needs to be at least two values\n        if len(line_split) <= 1:\n            continue\n        # store the keys\n        key = line_split[0]\n        if key == 'newmtl':\n            if mtllib:\n                mtllibs.append(mtllib)\n            mtllib = {'newmtl': line_split[1],\n                      'map_Kd': None,\n                      'Kd': None}\n        elif key == 'map_Kd':\n            mtllib[key] = line_split[1]\n        elif key == 'Kd':\n            mtllib[key] = [float(x) for x in line_split[1:]]\n    if mtllib:\n        mtllibs.append(mtllib)\n\n    return mtllibs",
+      "reserve": {
+        "source_sha256": "95f6d0f5478449c16db3e9657da0e43741ef71d13a4d16d887d2a447196dfc79",
+        "root_notices": [
+          {
+            "url": "https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/LICENSE.md",
+            "sha256": "aa5f08b59e979fcb94975511f468edc3121f5f93c9b0752c9406937e4c26c692",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "107c6b6ecd35502db2e6e5c574341f3feb8ecf32067895d14089fdda8e4e73d8",
+            "pinned_text": "The MIT License (MIT)\n\nCopyright (c) 2015 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "archived_text": "The MIT License (MIT)\n\nCopyright (c) 2019 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "whitespace_normalized_equal": false,
+            "diff_archive_to_pinned": [
+              "--- CodeSearchNet catalog",
+              "+++ Pinned commit",
+              "@@ -1,6 +1,6 @@",
+              " The MIT License (MIT)",
+              " ",
+              "-Copyright (c) 2019 Michael Dawson-Haggerty",
+              "+Copyright (c) 2015 Michael Dawson-Haggerty",
+              " ",
+              " Permission is hereby granted, free of charge, to any person obtaining a copy",
+              " of this software and associated documentation files (the \"Software\"), to deal"
+            ]
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/mikedh/trimesh/zip/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518",
+          "archive_sha256": "c3af6f10ada1d0eb91a5c5fbe4cf075c707d02a54a651d1e03ee36020a524e95"
+        },
+        "source_path": "trimesh/exchange/wavefront.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "vcfutilsConsensus": {
+      "source_url": "https://github.com/AguaClara/aguaclara/blob/8dd4e734768b166a7fc2b60388a24df2f93783fc/aguaclara/research/procoda_parser.py#L89-L102",
+      "source_sha256": "f8bce4f176caa7cf3e3cd6dc2b82cce0500f775b6c8abbbb3000c7e6101b6bfd",
+      "span": "def time_column_index(time, time_column):\n    \"\"\"Return the index of lowest time in the column of times that is greater\n    than or equal to the given time.\n\n    :param time: the time to index from the column of time; a day fraction\n    :type time: float\n    :param time_column: a list of times (in day fractions), must be increasing and equally spaced\n    :type time_column: float list\n\n    :return: approximate index of the time from the column of times\n    :rtype: int\n    \"\"\"\n    interval = time_column[1]-time_column[0]\n    return int(round((time - time_column[0])/interval + .5))",
+      "reserve": {
+        "source_sha256": "f8bce4f176caa7cf3e3cd6dc2b82cce0500f775b6c8abbbb3000c7e6101b6bfd",
+        "root_notices": [
+          {
+            "url": "https://github.com/AguaClara/aguaclara/blob/8dd4e734768b166a7fc2b60388a24df2f93783fc/LICENSE",
+            "sha256": "9b24c9bbf1a6e2fea770ff3db10ae7d2ff0440e1f8959bf612bac5038a238dc1",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "b2dd9b66c8b129af0cd982b5fea1db0b7fb0e145dee4b56f70926d60064845ee",
+            "pinned_text": "MIT License\n\nCopyright (c) 2017 AguaClara\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "archived_text": "MIT License\n\nCopyright (c) 2019 AguaClara\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "whitespace_normalized_equal": false,
+            "diff_archive_to_pinned": [
+              "--- CodeSearchNet catalog",
+              "+++ Pinned commit",
+              "@@ -1,6 +1,6 @@",
+              " MIT License",
+              " ",
+              "-Copyright (c) 2019 AguaClara",
+              "+Copyright (c) 2017 AguaClara",
+              " ",
+              " Permission is hereby granted, free of charge, to any person obtaining a copy",
+              " of this software and associated documentation files (the \"Software\"), to deal"
+            ]
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/AguaClara/aguaclara/zip/8dd4e734768b166a7fc2b60388a24df2f93783fc",
+          "archive_sha256": "79b987c5c05b1e5b34dafddaa146f6e0a44bdd4a694928830518bc1b50007cf6"
+        },
+        "source_path": "aguaclara/research/procoda_parser.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "getSelectedTab": {
+      "source_url": "https://github.com/twisted/mantissa/blob/53e5502aba23ce99be78b27f923a276593033fe8/xmantissa/webnav.py#L164-L198",
+      "source_sha256": "005f7d350fbc7581400895ae4c9279341f61fe1954e0fd066f03c65de2be34a7",
+      "span": "def getSelectedTab(tabs, forURL):\n    \"\"\"\n    Returns the tab that should be selected when the current\n    resource lives at C{forURL}.  Call me after L{setTabURLs}\n\n    @param tabs: sequence of L{Tab} instances\n    @param forURL: L{nevow.url.URL}\n\n    @return: L{Tab} instance\n    \"\"\"\n\n    flatTabs = []\n\n    def flatten(tabs):\n        for t in tabs:\n            flatTabs.append(t)\n            flatten(t.children)\n\n    flatten(tabs)\n    forURL = '/' + forURL.path\n\n    for t in flatTabs:\n        if forURL == t.linkURL:\n            return t\n\n    flatTabs.sort(key=lambda t: len(t.linkURL), reverse=True)\n\n    for t in flatTabs:\n        if not t.linkURL.endswith('/'):\n            linkURL = t.linkURL + '/'\n        else:\n            linkURL = t.linkURL\n\n        if forURL.startswith(linkURL):\n            return t"
+    },
+    "get_instance_volumes": {
+      "source_url": "https://github.com/merll/docker-map/blob/e14fe86a6ff5c33d121eb2f9157e9359cb80dd02/dockermap/map/policy/utils.py#L81-L99",
+      "source_sha256": "254c18a73f8ed51e3f67fbbb21de3dd486f3a7bc29db354fb8ce259f6ecaaa09",
+      "span": "def get_instance_volumes(instance_detail, check_names):\n    \"\"\"\n    Extracts the mount points and mapped directories or names of a Docker container.\n\n    :param instance_detail: Result from a container inspection.\n    :type instance_detail: dict\n    :param check_names: Whether to check for named volumes.\n    :type check_names: bool\n    :return: Dictionary of volumes, with the destination (inside the container) as a key, and the source (external to\n     the container) as values. If ``check_names`` is ``True``, the value contains the mounted volume name instead.\n    :rtype: dict[unicode | str, unicode | str]\n    \"\"\"\n    if 'Mounts' in instance_detail:\n        if check_names:\n            return {m['Destination']: m.get('Name') or m['Source']\n                    for m in instance_detail['Mounts']}\n        return {m['Destination']: m['Source']\n                for m in instance_detail['Mounts']}\n    return instance_detail.get('Volumes') or {}"
+    },
+    "print_tree_recursive": {
+      "source_url": "https://github.com/djgagne/hagelslag/blob/6fb6c3df90bf4867e13a97d3460b14471d107df1/hagelslag/util/output_tree_ensembles.py#L72-L116",
+      "source_sha256": "9c646bf04ff33e05a3d6d20318ba1dc7c60ffd5802ba8f7d1654a987717c3510",
+      "span": "def print_tree_recursive(tree_obj, node_index, attribute_names=None):\n    \"\"\"\n    Recursively writes a string representation of a decision tree object.\n\n    Parameters\n    ----------\n    tree_obj : sklearn.tree._tree.Tree object\n        A base decision tree object\n    node_index : int\n        Index of the node being printed\n    attribute_names : list\n        List of attribute names\n    \n    Returns\n    -------\n    tree_str : str\n        String representation of decision tree in the same format as the parf library.\n    \"\"\"\n    tree_str = \"\"\n    if node_index == 0:\n        tree_str += \"{0:d}\\n\".format(tree_obj.node_count)\n    if tree_obj.feature[node_index] >= 0:\n        if attribute_names is None:\n            attr_val = \"{0:d}\".format(tree_obj.feature[node_index])\n        else:\n            attr_val = attribute_names[tree_obj.feature[node_index]]\n        tree_str += \"b {0:d} {1} {2:0.4f} {3:d} {4:1.5e}\\n\".format(node_index,\n                                                                   attr_val,\n                                                                   tree_obj.weighted_n_node_samples[node_index],\n                                                                   tree_obj.n_node_samples[node_index],\n                                                                   tree_obj.threshold[node_index])\n    else:\n        if tree_obj.max_n_classes > 1:\n            leaf_value = \"{0:d}\".format(tree_obj.value[node_index].argmax())\n        else:\n            leaf_value = \"{0}\".format(tree_obj.value[node_index][0][0])\n        tree_str += \"l {0:d} {1} {2:0.4f} {3:d}\\n\".format(node_index,\n                                                          leaf_value,\n                                                          tree_obj.weighted_n_node_samples[node_index],\n                                                          tree_obj.n_node_samples[node_index])\n    if tree_obj.children_left[node_index] > 0:\n        tree_str += print_tree_recursive(tree_obj, tree_obj.children_left[node_index], attribute_names)\n    if tree_obj.children_right[node_index] > 0:\n        tree_str += print_tree_recursive(tree_obj, tree_obj.children_right[node_index], attribute_names)\n    return tree_str"
+    },
+    "histogram": {
+      "source_url": "https://github.com/hobson/aima/blob/3572b2fb92039b4a1abe384be8545560fbd3d470/aima/utils.py#L432-L443",
+      "source_sha256": "d554ed80f011c5ff98f435db7ec1a7cce1dac343e0ab2c32e80ff926cfcd529b",
+      "span": "def histogram(values, mode=0, bin_function=None):\n    \"\"\"Return a list of (value, count) pairs, summarizing the input values.\n    Sorted by increasing value, or if mode=1, by decreasing count.\n    If bin_function is given, map it over values first.\"\"\"\n    if bin_function: values = map(bin_function, values)\n    bins = {}\n    for val in values:\n        bins[val] = bins.get(val, 0) + 1\n    if mode:\n        return sorted(bins.items(), key=lambda x: (x[1],x[0]), reverse=True)\n    else:\n        return sorted(bins.items())"
+    },
+    "to_triplets": {
+      "source_url": "https://github.com/mar10/wsgidav/blob/cec0d84222fc24bea01be1cea91729001963f172/wsgidav/util.py#L646-L657",
+      "source_sha256": "e54a9ce0f3a39eb8bf5ec05795db4a3f4d9b50d7b9f9e50fbd348c0121df6410",
+      "span": "def is_child_uri(parentUri, childUri):\n    \"\"\"Return True, if childUri is a child of parentUri.\n\n    This function accounts for the fact that '/a/b/c' and 'a/b/c/' are\n    children of '/a/b' (and also of '/a/b/').\n    Note that '/a/b/cd' is NOT a child of 'a/b/c'.\n    \"\"\"\n    return (\n        parentUri\n        and childUri\n        and childUri.rstrip(\"/\").startswith(parentUri.rstrip(\"/\") + \"/\")\n    )",
+      "reserve": {
+        "source_sha256": "e54a9ce0f3a39eb8bf5ec05795db4a3f4d9b50d7b9f9e50fbd348c0121df6410",
+        "root_notices": [
+          {
+            "url": "https://github.com/mar10/wsgidav/blob/cec0d84222fc24bea01be1cea91729001963f172/LICENSE",
+            "sha256": "a95c307807f8f5b404301b593b26b41d387982120f5683187c24247084081127",
+            "matches_archive": false,
+            "error": null,
+            "archived_text_sha256": "5575a7aca09c6c66a0be55a197aeda9930dcf5acd599d77bd8e1c4ac514dfeca",
+            "pinned_text": "The MIT License\r\n\r\nCopyright (c) 2009-2019 Martin Wendt, (Original PyFileServer (c) 2005 Ho Chun Wei)\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the \"Software\"), to deal\r\nin the Software without restriction, including without limitation the rights\r\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the Software is\r\nfurnished to do so, subject to the following conditions:\r\n\r\nThe above copyright notice and this permission notice shall be included in\r\nall copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\r\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\r\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\r\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\r\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\r\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\r\nTHE SOFTWARE.\r\n",
+            "archived_text": "The MIT License\n\nCopyright (c) 2009-2019 Martin Wendt, (Original PyFileServer (c) 2005 Ho Chun Wei)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n",
+            "whitespace_normalized_equal": true,
+            "diff_archive_to_pinned": []
+          }
+        ],
+        "tree": {
+          "method": "publisher archive matched to cached source hashes",
+          "url": "https://codeload.github.com/mar10/wsgidav/zip/cec0d84222fc24bea01be1cea91729001963f172",
+          "archive_sha256": "ddfe7ecfa83785361f75ed0d0b1e6541b4ec0c2fd162c0778021678ed0778a55"
+        },
+        "source_path": "wsgidav/util.py",
+        "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+      }
+    },
+    "sample": {
+      "source_url": "https://github.com/peri-source/peri/blob/61beed5deaaf978ab31ed716e8470d86ba639867/peri/states.py#L20-L44",
+      "source_sha256": "d2a93a99d9a63b1656ed3fb5795586f753052420374e388fa687ad139558268a",
+      "span": "def sample(field, inds=None, slicer=None, flat=True):\n    \"\"\"\n    Take a sample from a field given flat indices or a shaped slice\n\n    Parameters\n    -----------\n    inds : list of indices\n        One dimensional (raveled) indices to return from the field\n\n    slicer : slice object\n        A shaped (3D) slicer that returns a section of image\n\n    flat : boolean\n        Whether to flatten the sampled item before returning\n    \"\"\"\n    if inds is not None:\n        out = field.ravel()[inds]\n    elif slicer is not None:\n        out = field[slicer].ravel()\n    else:\n        out = field\n\n    if flat:\n        return out.ravel()\n    return out"
+    },
+    "permission_check": {
+      "source_url": "https://github.com/odrling/peony-twitter/blob/967f98e16e1889389540f2e6acbf7cc7a1a80203/peony/commands/utils.py#L31-L66",
+      "source_sha256": "6eb654cdb2f833dd662993aa3226aa878772c316785a28b297d9339de4a19b21",
+      "span": "def permission_check(data, command_permissions,\n                     command=None, permissions=None):\n    \"\"\"\n        Check the permissions of the user requesting a command\n\n    Parameters\n    ----------\n    data : dict\n        message data\n    command_permissions : dict\n        permissions of the command, contains all the roles as key and users\n        with these permissions as values\n    command : function\n        the command that is run\n    permissions : tuple or list\n        a list of permissions for the command\n\n    Returns\n    -------\n    bool\n        True if the user has the right permissions, False otherwise\n    \"\"\"\n    if permissions:\n        pass\n    elif command:\n        if hasattr(command, 'permissions'):\n            permissions = command.permissions\n        else:\n            return True  # true if no permission is required\n    else:\n        msg = \"{name} must be called with command or permissions argument\"\n        raise RuntimeError(msg.format(name=\"_permission_check\"))\n\n    return any(data['sender']['id'] in command_permissions[permission]\n               for permission in permissions\n               if permission in command_permissions)"
+    },
+    "tee": {
+      "source_url": "https://github.com/Kortemme-Lab/klab/blob/6d410ad08f1bd9f7cbbb28d7d946e94fbaaa2b6b/klab/process.py#L26-L66",
+      "source_sha256": "68ecb452ef3fb0ecff3188f4dc4ad4608ec984555acb38946b907b7ff35e5caa",
+      "span": "def tee(*popenargs, **kwargs):\n    \"\"\"\n    Run a command as if it were piped though tee.\n\n    Output generated by the command is displayed in real time to the terminal.  \n    It is also captured in strings and returned once the process terminated.  \n    This function is very useful for logging output from cluster runs.  Naive \n    approaches like check_output() are vulnerable to crashes (i.e. if a job \n    exceeds its time limit) if they hold all output until the end.  This \n    function echos any output as soon as it's generated, so that the cluster \n    logging system will still work.\n    \"\"\"\n\n    import subprocess, select, sys\n\n    process = subprocess.Popen(\n            stdout=subprocess.PIPE, stderr=subprocess.PIPE,\n            *popenargs, **kwargs)\n\n    stdout, stderr = '', ''\n\n    def read_stream(input_callback, output_stream):   # (no fold)\n        read = input_callback()\n        output_stream.write(read)\n        output_stream.flush()\n        return read\n\n    while process.poll() is None:\n        watch = process.stdout.fileno(), process.stderr.fileno()\n        ready = select.select(watch, [], [])[0]\n\n        for fd in ready:\n            if fd == process.stdout.fileno():\n                stdout += read_stream(process.stdout.readline, sys.stdout)\n            if fd == process.stderr.fileno():\n                stderr += read_stream(process.stderr.readline, sys.stderr)\n\n    stdout += read_stream(process.stdout.read, sys.stdout)\n    stderr += read_stream(process.stderr.read, sys.stderr)\n\n    return stdout, stderr"
+    },
+    "get_shared_secret": {
+      "source_url": "https://github.com/xeroc/python-graphenelib/blob/8bb5396bc79998ee424cf3813af478304173f3a6/graphenebase/memo.py#L18-L37",
+      "source_sha256": "bfdac83956ada1333da3e638bac57646de45f2c54ed3761b368bfd2b59f6b713",
+      "span": "def get_shared_secret(priv, pub):\n    \"\"\" Derive the share secret between ``priv`` and ``pub``\n\n        :param `Base58` priv: Private Key\n        :param `Base58` pub: Public Key\n        :return: Shared secret\n        :rtype: hex\n\n        The shared secret is generated such that::\n\n            Pub(Alice) * Priv(Bob) = Pub(Bob) * Priv(Alice)\n\n    \"\"\"\n    pub_point = pub.point()\n    priv_point = int(repr(priv), 16)\n    res = pub_point * priv_point\n    res_hex = \"%032x\" % res.x()\n    # Zero padding\n    res_hex = \"0\" * (64 - len(res_hex)) + res_hex\n    return res_hex"
+    }
+  }
+}

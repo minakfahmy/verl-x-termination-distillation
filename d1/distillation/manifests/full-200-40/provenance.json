@@ -1,0 +1,9 @@
+{
+  "review_packet_sha256": "915c4865db7e6c9ce36e9aa9fd0c810a0e8b9848e5402aa3f3dfe66f4fb01c3b",
+  "approved_selection_sha256": "337c1a2546035aa5557fc9b8b3f30dd5755ffcc45061dedb997cae5e1a9c8e4f",
+  "approval_reference": "CS541-D1-v3-2026-11-27",
+  "manifest_sha256": {
+    "train": "08ec0daf09dbe88de25fbb9c0c088e2a55605d0c5084b7c0257f6ab7b3f67e69",
+    "validation": "52ab179430a7f982ca4dc5da153da305cac3be8c35e3ea30edc6b935e7beed05"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "correctness_unscored",
+  "measurement_source": "Verified archived Turing predictions and Slurm accounting",
+  "test_cases": 20,
+  "scored_cases": 0,
+  "test_manifest": "baseline\\manifests\\mbppplus-v020-candidate20\\manifest.jsonl",
+  "test_manifest_sha256": "d1fdbfc6bed50c3394d93460033d0d6e64296967a304da894e296aecda56fe0f",
+  "benchmark": "MBPP+ v0.2.0",
+  "benchmark_subset_sha256": "7442f720e3502ed2ab8764d58c6ed5eadfe3f09f3bff81582130e3e3f6fc1242",
+  "d1_scope": "supplemental Qwen experiment",
+  "d1_training_job": 2605087,
+  "d1_training_state_recorded": "COMPLETED",
+  "d1_training_exit_code_recorded": "0:0",
+  "s": {
+    "checkpoint": "/scratch/smaheshwari/sandhia-qwen/models/Qwen2.5-Coder-1.5B-Instruct",
+    "inference_job": 2528353,
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "base_pass_at_1": null,
+    "base_plus_pass_at_1": null,
+    "mean_generation_seconds": 4.2555172,
+    "mean_generated_tokens": 195.7,
+    "eos_finishes": 12,
+    "cap_hits": 8
+  },
+  "d1": {
+    "checkpoint": "/scratch/smaheshwari/sandhia-qwen/distillation/runs/student-2605087/merged",
+    "inference_job": 2605202,
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "base_pass_at_1": null,
+    "base_plus_pass_at_1": null,
+    "mean_generation_seconds": 1.9146017,
+    "mean_generated_tokens": 81.85,
+    "eos_finishes": 20,
+    "cap_hits": 0
+  },
+  "difference_d1_minus_s": {
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "base_pass_at_1": null,
+    "base_plus_pass_at_1": null,
+    "mean_generation_seconds": -2.3409155,
+    "mean_generated_tokens": -113.85,
+    "cap_hits": -8
+  },
+  "mean_generation_time_reduction_percent": 55.01,
+  "paired_counts": {
+    "improved": null,
+    "regressed": null,
+    "both_pass": null,
+    "both_fail": null,
+    "unscored": 20
+  },
+  "pair_evidence_sha256": "c23f93392a29491f2ae41fd25c141616ba4963b25cfce01bae7a2ae816a1dc09",
+  "paired_input_hashes": {
+    "manifest": "d1fdbfc6bed50c3394d93460033d0d6e64296967a304da894e296aecda56fe0f",
+    "baseline_raw": "77b8cff79d364a44affffb63bbadaec63081b18197e66a54ea704d355ee5591a",
+    "distilled_raw": "e2e8140a975fe4035e7bc2aacbed9a8457e3440653c684ff0b70ae0ef84bd8e6",
+    "baseline_samples": "6a03a935877dc335c3bc3dd036ac5847dd333d5649b815c21d079fafef4d1b4f",
+    "distilled_samples": "e8b5e14c0c71fb9cea9dbfb95f1917dc3a94ffd6d31a74ba41b505bb9ab39d63"
+  }
+}

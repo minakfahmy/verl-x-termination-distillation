@@ -1,0 +1,135 @@
+{
+  "source_evidence_sha256": "6d5de4318044c732a8aa8883c31fa10f23cd612811186c9363ca9258b038a013",
+  "license_archive_sha256": "7223c6460bebfa85697b586da91e47bc5d64790a4d60bba5917106458ab6b40e",
+  "checks": {
+    "dict_factory": {
+      "source_sha256": "2fa996ee228db6625156dbd875eeec7c29821400671af33f19d35e4a030238f6",
+      "root_notices": [
+        {
+          "url": "https://github.com/orb-framework/orb/blob/575be2689cb269e65a0a2678232ff940acc19e5a/LICENSE.md",
+          "sha256": "7fd165a3cd0b8a47aa28e46be503659e73742d3e5fd4b325d9782e0999687638",
+          "matches_archive": false,
+          "error": null,
+          "archived_text_sha256": "b071e90da001748645a73666baf28afa79038071dc62eb5f16247b25047e9603",
+          "pinned_text": "The MIT License (MIT)\r\n=====================\r\n\r\nCopyright (C) 2011-2016 Bites of Code\r\n\r\nPermission is hereby granted, free of charge, to any person\r\nobtaining a copy of this software and associated documentation\r\nfiles (the \u201cSoftware\u201d), to deal in the Software without\r\nrestriction, including without limitation the rights to use,\r\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\r\ncopies of the Software, and to permit persons to whom the\r\nSoftware is furnished to do so, subject to the following\r\nconditions:\r\n\r\nThe above copyright notice and this permission notice shall be\r\nincluded in all copies or substantial portions of the Software.\r\n\r\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\r\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\r\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\r\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\r\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\r\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\r\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\r\nOTHER DEALINGS IN THE SOFTWARE.\r\n",
+          "archived_text": "The MIT License (MIT)\n=====================\n\nCopyright (C) 2011-2016 Bites of Code\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the \u201cSoftware\u201d), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n",
+          "whitespace_normalized_equal": true,
+          "diff_archive_to_pinned": []
+        }
+      ],
+      "tree": {
+        "method": "publisher archive matched to cached source hashes",
+        "url": "https://codeload.github.com/orb-framework/orb/zip/575be2689cb269e65a0a2678232ff940acc19e5a",
+        "archive_sha256": "3645fc1f57e1aa5a11dc9092f0168dc2412bcf82334237893198329ca9b3a16c"
+      },
+      "source_path": "orb/core/connection_types/sql/sqlite/sqliteconnection.py",
+      "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+    },
+    "distance_to_end": {
+      "source_sha256": "ecb9e8bdf919c74ef5c03f842d52ae000102c33361a119123dbce0f1ac93ddb9",
+      "root_notices": [
+        {
+          "url": "https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/LICENSE.md",
+          "sha256": "aa5f08b59e979fcb94975511f468edc3121f5f93c9b0752c9406937e4c26c692",
+          "matches_archive": false,
+          "error": null,
+          "archived_text_sha256": "107c6b6ecd35502db2e6e5c574341f3feb8ecf32067895d14089fdda8e4e73d8",
+          "pinned_text": "The MIT License (MIT)\n\nCopyright (c) 2015 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "archived_text": "The MIT License (MIT)\n\nCopyright (c) 2019 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "whitespace_normalized_equal": false,
+          "diff_archive_to_pinned": [
+            "--- CodeSearchNet catalog",
+            "+++ Pinned commit",
+            "@@ -1,6 +1,6 @@",
+            " The MIT License (MIT)",
+            " ",
+            "-Copyright (c) 2019 Michael Dawson-Haggerty",
+            "+Copyright (c) 2015 Michael Dawson-Haggerty",
+            " ",
+            " Permission is hereby granted, free of charge, to any person obtaining a copy",
+            " of this software and associated documentation files (the \"Software\"), to deal"
+          ]
+        }
+      ],
+      "tree": {
+        "method": "publisher archive matched to cached source hashes",
+        "url": "https://codeload.github.com/mikedh/trimesh/zip/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518",
+        "archive_sha256": "c3af6f10ada1d0eb91a5c5fbe4cf075c707d02a54a651d1e03ee36020a524e95"
+      },
+      "source_path": "trimesh/util.py",
+      "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+    },
+    "split_extension": {
+      "source_sha256": "ecb9e8bdf919c74ef5c03f842d52ae000102c33361a119123dbce0f1ac93ddb9",
+      "root_notices": [
+        {
+          "url": "https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/LICENSE.md",
+          "sha256": "aa5f08b59e979fcb94975511f468edc3121f5f93c9b0752c9406937e4c26c692",
+          "matches_archive": false,
+          "error": null,
+          "archived_text_sha256": "107c6b6ecd35502db2e6e5c574341f3feb8ecf32067895d14089fdda8e4e73d8",
+          "pinned_text": "The MIT License (MIT)\n\nCopyright (c) 2015 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "archived_text": "The MIT License (MIT)\n\nCopyright (c) 2019 Michael Dawson-Haggerty\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "whitespace_normalized_equal": false,
+          "diff_archive_to_pinned": [
+            "--- CodeSearchNet catalog",
+            "+++ Pinned commit",
+            "@@ -1,6 +1,6 @@",
+            " The MIT License (MIT)",
+            " ",
+            "-Copyright (c) 2019 Michael Dawson-Haggerty",
+            "+Copyright (c) 2015 Michael Dawson-Haggerty",
+            " ",
+            " Permission is hereby granted, free of charge, to any person obtaining a copy",
+            " of this software and associated documentation files (the \"Software\"), to deal"
+          ]
+        }
+      ],
+      "tree": {
+        "method": "publisher archive matched to cached source hashes",
+        "url": "https://codeload.github.com/mikedh/trimesh/zip/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518",
+        "archive_sha256": "c3af6f10ada1d0eb91a5c5fbe4cf075c707d02a54a651d1e03ee36020a524e95"
+      },
+      "source_path": "trimesh/util.py",
+      "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+    },
+    "wrap": {
+      "source_sha256": "ac2ba7294b3c6c0f363086c42fb4fed7806a62d16e6eaca565182c3b8897bc02",
+      "root_notices": [
+        {
+          "url": "https://github.com/graphql-python/graphql-core-next/blob/073dce3f002f897d40f9348ffd8f107815160540/LICENSE",
+          "sha256": "9d42257f786df4034235f02494d29008939d1c762d3c2b802326c96d098fe029",
+          "matches_archive": false,
+          "error": null,
+          "archived_text_sha256": "c8d669d56efbd9b9229555c35ad619f6bea49742591442d2e36c79088115cd74",
+          "pinned_text": "MIT License\n\nCopyright (c) Facebook, Inc. and its affiliates (GraphQL.js)\nCopyright (c) Syrus Akbary (GraphQL-core)\nCopyright (c) Christoph Zwerschke (GraphQL-core-next)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "archived_text": "MIT License\n\nCopyright (c) GraphQL Contributors (GraphQL.js)\nCopyright (c) Syrus Akbary (GraphQL-core 2)\nCopyright (c) Christoph Zwerschke (GraphQL-core 3)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+          "whitespace_normalized_equal": false,
+          "diff_archive_to_pinned": [
+            "--- CodeSearchNet catalog",
+            "+++ Pinned commit",
+            "@@ -1,8 +1,8 @@",
+            " MIT License",
+            " ",
+            "-Copyright (c) GraphQL Contributors (GraphQL.js)",
+            "-Copyright (c) Syrus Akbary (GraphQL-core 2)",
+            "-Copyright (c) Christoph Zwerschke (GraphQL-core 3)",
+            "+Copyright (c) Facebook, Inc. and its affiliates (GraphQL.js)",
+            "+Copyright (c) Syrus Akbary (GraphQL-core)",
+            "+Copyright (c) Christoph Zwerschke (GraphQL-core-next)",
+            " ",
+            " Permission is hereby granted, free of charge, to any person obtaining a copy",
+            " of this software and associated documentation files (the \"Software\"), to deal"
+          ]
+        }
+      ],
+      "tree": {
+        "method": "publisher archive matched to cached source hashes",
+        "url": "https://codeload.github.com/graphql-python/graphql-core-next/zip/073dce3f002f897d40f9348ffd8f107815160540",
+        "archive_sha256": "53dfec5f529d66495901717e5d538e54ef62b585ece2e9e8fbd8cde5dc1b6654"
+      },
+      "source_path": "graphql/language/printer.py",
+      "scope": "The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation."
+    }
+  }
+}

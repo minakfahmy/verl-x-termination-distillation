@@ -1,0 +1,284 @@
+{
+  "csn-python-v2-dce82995fd9b6007d97b03a38c85ca22205cf68e137c563c2ab5961da354441d": {
+    "name": "write",
+    "clarification": "Pass filename and mode as singleton sequences, with mode 'a' or 'w', and lines as an iterable of strings. Strip each line's trailing whitespace, add one newline, and return True after writing.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-522670753960b00af6794149205772c17534c13df8dd2aef60d7548c313a056b": {
+    "name": "normalizeBoolean",
+    "clarification": "Return a bool for bool inputs and integer 0 or 1. Raise ValueError for other inputs.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-6b82d4a40542d527c896b4c2037ccd0a77ada703eec131e90d30a3dbb45483b5": {
+    "name": "dfs_iterative",
+    "clarification": "Use indexed outgoing neighbors and a mutable boolean sequence. Mark all previously unmarked reachable vertices in place, mark start immediately, and return None.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-efc1db1248756b52b164aa8cf0ec15d4f56efa5e88c3acb642e393de426e72f2": {
+    "name": "part_sum",
+    "clarification": "Require 0 <= i <= len(x). Yield one sum per subset of the suffix, including the empty subset and repeated sums.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-7c0146946c032336107b52fd230477f78516e35302299d2745d54b6c884c7ca1": {
+    "name": "this_and_prev",
+    "clarification": "Accept an iterator and yield adjacent pairs in earlier-then-later order. Yield nothing for fewer than two items.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-ab2732534943d557647e0e428910d260a87c64c0e5f674b3ba809e830ca529c5": {
+    "name": "dfs_grid",
+    "clarification": "Use a nonempty rectangular mutable grid and valid start coordinates. Mark the start unconditionally and traverse orthogonally adjacent free cells in place. Return None.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-647d74e6b289adc5fc380c4a2531d2ac12315510dca39277e211738ae5d5952d": {
+    "name": "reduce_multiline",
+    "clarification": "Convert the argument to str, split on newline, strip each line, drop empty pieces and join with single spaces.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-beb68b021858dd7e358bfef9b31ffbda6718b91910451092ef70543d3df7e82d": {
+    "name": "binom",
+    "clarification": "Return an integer. Return 1 for k=0 and 0 for k>n.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-352a67a20b92e69fe9ef8156631d8d2ec25ae00660c9500a28e87bc4827c3690": {
+    "name": "fast_exponentiation2",
+    "clarification": "Restrict q to at least 2, so exponent zero returns 1 consistently with modular exponentiation.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-23d8150f8d2f4f26e4e40385b2158304168bb4412c2b3ad771bccb9f8545715a": {
+    "name": "read",
+    "clarification": "Accept a text filename with no blank lines or inline comments. Skip stripped lines beginning with #. Return a list of (positive_variable_or_None, list_of_negative_variables) tuples in input order.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-dbbd7207e14e0467fca5debb9b621faf6b25b4c39ac77860c14c5b5a7628fffd": {
+    "name": "relative_abundance",
+    "clarification": "Use a nonempty mapping from genome to equal-length coverage sequences. Normalize each sample column independently, returning 0 for a column with sum zero. Return a new mapping of lists.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-8da883252bb41672c03c0bd1acb27270109911da510de0430e1caca56eca31f8": {
+    "name": "extract",
+    "clarification": "Use two-element lists for internal nodes and hashable symbols for leaves. Write symbol-to-bit-string entries into code in place, restore prefix, and return None.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-e617ae688cb8d990b43e8ecdf6266dbef33f172d29dc3ec1758844bfc7f85c06": {
+    "name": "downsample",
+    "clarification": "Accept a finite iterable and integer target_length greater than 1. Return a list, retaining all values when shorter than the target and otherwise using floor(i*(n-1)/(target_length-1)) for each index.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-fa7997acbb922fcecb658dcf83db390d5358650024dd98a6941b9f2ffba2f449": {
+    "name": "parse_cigar",
+    "clarification": "For valid CIGAR strings limited to M, I and D, return a list of (integer count, operation letter) tuples,.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-3b77fb1ac229827acfd40b24055231d20877c4d8ae0ec9d40a0bd41c28b46950": {
+    "name": "is_autosomal",
+    "clarification": "Restrict inputs to canonical chromosome strings '1' through '22' or 'chr1' through 'chr22', or canonical non-autosome names such as X, Y and MT with optional chr prefix. Return a bool. Other numeric or punctuated forms are outside scope.",
+    "replace_description": false,
+    "hold": true
+  },
+  "csn-python-v2-8b76ed7a5f7fdab43c77df7c3a3a36fc7d09f80b456fa46be8c14cc6e9c85002": {
+    "name": "bits_clear_in_range",
+    "clarification": "Accept a bit-vector protocol with next_clear(i) and next_set(i) returning positions at or after i, with an end sentinel at least range_end. Yield half-open clear runs clipped to the requested range.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-4a436a3864b676e0e7e0c4ccaf3137d81a18b5587b518bd610c3f9974b2940f0": {
+    "name": "double_check_attribute",
+    "clarification": "Test truthiness rather than identity with None. A truthy setter succeeds immediately. Otherwise read the named existing attribute and raise ValueError if falsey, using custom text if truthy. Success returns None.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-61b7eedbcdc9702824289a713899ece7f3cc171e32f8e7f85a186908aa682d90": {
+    "name": "complete_features",
+    "clarification": "Use db.all_features() and feature objects with attributes and featuretype. Yield non-transcript features in order when both attribute keys have a truthy first value. Present attribute values are nonempty sequences.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-a2035a908b07e89f0153ef95319090555739176ec3ca5821d031a779ec50d628": {
+    "name": "bezout",
+    "clarification": "Return integer coefficients (u, v) such that a*u+b*v=gcd(a,b). For b=0 return (1,0).",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-7f15172c58a45e40399fac5f06aa59c5572170118913c8a8cc23b1f17de9b8e7": {
+    "name": "max_interval_intersec",
+    "clarification": "Require nonempty intervals with left < right, but allow an empty collection. Return (maximum_count, smallest maximizing coordinate), or (0, None) for an empty collection.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-f0696c06b16abe45dcaa97720567d8f43a7c79d88816dd3ea1ce4ed8013a50eb": {
+    "name": "write_graph",
+    "clarification": "Use adjacency lists or dictionaries keyed by contiguous vertex indices and optional node and arc labels indexed by vertex and pair. Write to dotfile and return None. The source has no weight argument. Confirm the exact DOT label and mark formatting before approval.",
+    "replace_description": true,
+    "hold": true
+  },
+  "csn-python-v2-3bace007b0aad0439882130f49da98e277a5093b94ddb390bf7367c9d769dda8": {
+    "name": "sanitize_dict",
+    "clarification": "Copy each mapping-like value with a keys() method into plain dicts recursively. Leave other values, including values inside lists, unchanged. Require acyclic input.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-a6bc69dd7aec078356a70ee7059084d26eb38d60219523146338cc1b402e8c8b": {
+    "name": "strip_end",
+    "clarification": "Remove one matching suffix. Empty or absent suffix leaves the text unchanged. Return a string.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-74aff7187f43204fbc979cda119a7c377fe48bfd6251ab9c45eec971fcd11587": {
+    "name": "levenshtein",
+    "clarification": "Return the minimum number of unit-cost single-character insertions, deletions and substitutions between the strings. Transposition is outside the operation set.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-3e673188abc5227e21bc8316ca62fc30d3a319f9ee11fc82c7a7aba6f44c9eed": {
+    "name": "bitScoreToEValue",
+    "clarification": "All arguments are numeric scalars. Return (dbSize - dbSequenceCount*lengthAdjustment) * (queryLength - lengthAdjustment) * 2.0**(-bitScore). No database access is needed.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-ab27c93029da91c4c9b94eed5f48b1892b1b82f0ca99c12ec5f48c8badf3be5a": {
+    "name": "reverse",
+    "clarification": "Use a list of outgoing-neighbor iterables indexed by integer vertex. Return a new adjacency list including isolated vertices, preserving repeated arcs and adding predecessors in source iteration order.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-78e2e0db7f2da13e92bc0a7d963497e5c41f0aee4deb8ff09a85a9c6cd8e8366": {
+    "name": "readline",
+    "clarification": "Accept a text stream with readline(). Always skip lines starting with # in column zero. Skip whitespace-only lines only when skip_blank is true. Return the original line including any newline, or None at EOF.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-52bb47b5c3ff5980fdc79d886a834fa94da9e12dac2d11232f3e522512a47b07": {
+    "name": "absolute_abundance",
+    "clarification": "Use a nonempty genome mapping with one record per sample and bases at record index zero, positive total_bases and no input key named Unassembled. Return per-genome percentage lists and add an Unassembled list equal to each column's remainder from 100.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-322fd69af4e3d9a99cf33d5d18e75110f52b0d8ebe4baf47680c457495b64548": {
+    "name": "calc_custom",
+    "clarification": "Use per-sample coverage numbers, positive corresponding totals, and a nonempty sequence[1]. If the scaffold is absent leave custom unchanged. Otherwise append (coverage*length/total)/length to each genome sample list in custom, creating lists if necessary. Return custom.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-62dfbadd585d539cc09ee7a14dea32b938caa7b2d5a3e830e03067c9483ea302": {
+    "name": "str_time_to_day_seconds",
+    "clarification": "Accept three colon-delimited integer fields and return hours*3600 + minutes*60 + seconds. No calendar or time-zone interpretation is needed.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-daa31eb4a56d098c545362157ed6a3aa497502ab90d7ef677e4d40974f0c1a6a": {
+    "name": "inversion_psf_shape_tag_from_inversion_psf_shape",
+    "clarification": "Accept None or a two-element shape (height, width). Return an empty string for None, or '_inv_psf_<height>x<width>' otherwise.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-6257f9697e8a11657aa977d28cceb877646534e92692abd65038610c81e3463e": {
+    "name": "parse_defines",
+    "clarification": "Pass strings with the command-line -D prefix already removed. Split at the first equals sign, default values to the string '1', and let later entries overwrite earlier keys.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-5857dbb4e5330d4bb44108cc24089fb45b0ed20f4eb2c6e783430ca51af83107": {
+    "name": "list_move_to_front",
+    "clarification": "Copy the input iterable into a list and move only the first equal occurrence to index zero. Keep the order of remaining items. Return the copy.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-b7c113c2fb76166ec9c65b5693a052459903edff7e4cf7f19886681b6656e023": {
+    "name": "queen_constraint",
+    "clarification": "Treat A and B as column indices and a and b as rows. Return True for the same column variable or for different rows on both different diagonals. Return a bool.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-c7d790d90fd6901beeb7cb582c7047578cf8f6eb97798e495922670322d8c186": {
+    "name": "forwardSlash",
+    "clarification": "Modify the list of path strings in place by replacing backslashes with forward slashes, preserving case. Return the same list.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-41fc9d98d025cbd068ea44afd2c05b488fffe8875605f9c355de2716250fdddc": {
+    "name": "class_name",
+    "clarification": "Accept a class or an instance and return its class's __module__ plus a dot plus __name__. Nested class names use __name__, without enclosing class names.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-a510194ab6ad2507ace3269012755b3c464f6b1496bea4207977a2c2cb88f89d": {
+    "name": "fill",
+    "clarification": "Accept a mutable indexable sequence. Assign item at indices from range(start, len(strip) if stop is None else stop, step). Require valid indices and nonzero step. Return None.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-04f902cfbf377c2a8f2a02a5eaa2610b5915980caea8b2bbd5e34131eee14322": {
+    "name": "execute",
+    "clarification": "Use a cursor-like object with execute. Scope debug output to examples with one placeholder per argument, no question marks in quoted text, and a tuple of parameters. Forward the original arguments and return the cursor result.",
+    "replace_description": false,
+    "hold": true
+  },
+  "csn-python-v2-4af78201885b09771c3eb5658b66d0a75c4b9b0bfa1de8d2982dcb2191f765df": {
+    "name": "memoize",
+    "clarification": "Use Python 3 dictionary membership. Without a truthy slot, cache by a hashable positional-argument tuple. With a slot, cache once per first object via its attribute, regardless of other arguments. No keyword arguments are in scope.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-96e8907e71048aa17cf77c12dbd3ef9c0d7e30089b14c3a442f978deb459079b": {
+    "name": "load_config_vars",
+    "clarification": "Read public attributes from dir(source_config), including inherited ones, and assign non-None values on target_config. Do not copy private attributes. Return None.",
+    "replace_description": true,
+    "hold": false
+  },
+  "csn-python-v2-1db90ed9f9b876e6e71dd2576ea09fb6a0dc9d4eecaeabc2f37efdc0e2e3d092": {
+    "name": "set_cors_config",
+    "clarification": "Accept an object with mutable .config. If CORS is present, uppercase its mapping keys and add them with prefix CORS_, retaining any explicit prefixed values. Return None.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-32995f1874437f4562518e144c67af8bad26597138e6a2d4988936fdeb13e830": {
+    "name": "get_volumes_from",
+    "clarification": "Specify the lightweight protocols: container_map.name and use_attached_parent_name, policy.aname, cname and default_volume_paths, config.uses entries with name and readonly, and config.attaches entries with name. Clarify precedence for each of the three include/parent branches before accepting.",
+    "replace_description": false,
+    "hold": true
+  },
+  "csn-python-v2-a91bdf0466f1abf9333764eee6f617c072b9f2fa9ba877b48b1b97d4cd7e88c0": {
+    "name": "norm_shape",
+    "clarification": "Accept values coercible by int() or iterable inputs. Return (int(shape),) when scalar coercion succeeds; otherwise return tuple(shape). Convert TypeError in both attempts to TypeError for invalid shape. Scalar ValueError propagates.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-9424cd53b1d9a854db7c387e71de7e34ffd8a403d0fbf12bc1c500f053ad20bb": {
+    "name": "fix_jp2_image",
+    "clarification": "Accept an image-like object supporting right shift at depth 15. Return the same object at 8 or 16, and image >> 1 at 15. Translate shift TypeError to IOError. Other depths raise ValueError. No Pillow or OpenCV import is required.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-7b4b8bce25165696c407eed4c4331a581171a15ad55082a92fc95e6cee4c2a26": {
+    "name": "get_gene_seqs",
+    "clarification": "Treat database_path as a directory path and gene as a filename stem. From <gene>.fsa skip the first line and concatenate the stripped remaining lines. Return a string and propagate file errors.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-22a29379af202427ba8cbe2608bc2b5be1c5b9950d65366e748ddccc0f09d3f3": {
+    "name": "refetch_for_update",
+    "clarification": "Accept a saved object with id and a class-level objects manager. Call select_for_update().get(id=obj.id) and return the fetched object. Require the caller to provide an active transaction when the backend requires one.",
+    "replace_description": false,
+    "hold": false
+  },
+  "csn-python-v2-e9b80994f2cc3fa8768ba96f95ba699153e1b062d7a030b7018ef3a9b5ac748f": {
+    "name": "prune_empty_node",
+    "clarification": "Give each node a truth-tested methods collection and a mutable branches list. Use seen as a set of ancestor object IDs and leave it unchanged. A node with methods returns False immediately. Otherwise an already-seen node returns True. Visit branches in order, remove those returning True, and stop on the first False. Return True if no visited branch returns False.",
+    "replace_description": false,
+    "hold": false
+  }
+}

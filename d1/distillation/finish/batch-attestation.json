@@ -1,0 +1,175 @@
+{
+  "review_packet_sha256": "393e2e3d3604dc8dfecdc6c539c0c7c97bcffb3a1e558fdc2674cdd192d941a9",
+  "reviewer": "",
+  "approval_reference": "",
+  "batches": [
+    {
+      "batch": "train-1",
+      "scope_sha256": "7a1d90b011e1904fd0f0f9773d3225e050922bfaeeed72be9ee01f704c952646",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 25 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "HOLD recommendation. anagrams omits duplicate-word and singleton-group behavior already identified in smoke review. this_and_prev explicitly yields adjacent pairs and is a near-duplicate of validation pairwise.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Cross-split near-duplicate: this_and_prev versus validation-2 pairwise; the latter adds a terminal sentinel. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-wrap",
+      "scope_sha256": "a628bdc047e35b07be9415a23b18809f3df780878e192873767f181a66211ae4",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 ac2ba7294b3c6c0f363086c42fb4fed7806a62d16e6eaca565182c3b8897bc02. https://github.com/graphql-python/graphql-core-next/blob/073dce3f002f897d40f9348ffd8f107815160540/LICENSE SHA-256 9d42257f786df4034235f02494d29008939d1c762d3c2b802326c96d098fe029. The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 0 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. Pinned MIT attribution names Facebook, Inc. and affiliates, Syrus Akbary and Christoph Zwerschke; catalog attribution differs.",
+      "prompt_quality_evidence": "REVIEW recommendation. Pinned conditional returns an empty string for None or an empty string, otherwise prefix + input + suffix.",
+      "semantic_overlap_evidence": "No automated flag. Conditional concatenation differs from Mbpp/11 and Mbpp/18 character removal. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-prune_empty_node",
+      "scope_sha256": "14e5508e106a0ca9017255893f3df0274e8f088ef74a3bd5ac5e0a1906079b0c",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 49abc97ed2a29459161f3bdcc191a9268859f63dca7216bdc2c464907334b084. https://github.com/coldfix/udiskie/blob/804c9d27df6f7361fec3097c432398f2d702f911/COPYING SHA-256 479d88114f425f69482003603c26875156fd38c7e50ff86e885623572a36e077. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. Pinned udiskie COPYING matched archive; preserve the copyright lines and MIT permission notice.",
+      "prompt_quality_evidence": "REVIEW recommendation. Clarified mutable branches and methods protocol, path-local cycle tracking and early return on a nonempty branch. The GPLv2 pl candidate stays excluded.",
+      "semantic_overlap_evidence": "No automated flag. Recursive pruning with in-place mutation does not match the frozen pilot contracts. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-2",
+      "scope_sha256": "58277fbb312130b72a64450e7d6ac11fd793885d7cd0ffe12d586f4685275e5d",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 25 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Six hashes differ from the original source audit. The amendments include integer CIGAR counts, the bit-vector next_clear/next_set protocol and column-wise normalization for relative_abundance. Review these contracts and unchanged rows before confirming.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Matrix transpose and multiplication do not implement Mbpp/12 row-sum sorting. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-dict_factory",
+      "scope_sha256": "33962399f01b9c7c71ba779880dfeb91daa69d5babf0b92d9bfc1448b7efbcaf",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 2fa996ee228db6625156dbd875eeec7c29821400671af33f19d35e4a030238f6. https://github.com/orb-framework/orb/blob/575be2689cb269e65a0a2678232ff940acc19e5a/LICENSE.md SHA-256 7fd165a3cd0b8a47aa28e46be503659e73742d3e5fd4b325d9782e0999687638. The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 0 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. Pinned ORB and catalog notices differ only by CRLF encoding.",
+      "prompt_quality_evidence": "REVIEW recommendation. Cursor.description supplies column names at index zero and row values are read by the same positions; later duplicate column names win.",
+      "semantic_overlap_evidence": "No automated flag. Mapping columns to row entries is distinct from index sorting and duplicate detection. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-is_autosomal",
+      "scope_sha256": "4a46f1cb40cacf67e760addf78a386c2f518dbc146569a11d618fcb57ea73339",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 6b89f3664069933669b267c5cd7ac54d39e079a79e59eb1150b780f63356a31f. https://github.com/bcbio/bcbio-nextgen/blob/6a9348c0054ccd5baffd22f1bb7d0422f6978b20/LICENSE.txt SHA-256 80343c5b8fc266448ba9042ea7483eaa205dc434f034f3c47182ae4f424cc1a2. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Narrow canonical strings deliberately exclude extra numeric and punctuated strings accepted by the pinned integer-coercion implementation.",
+      "semantic_overlap_evidence": "No automated flag. Canonical chromosome classification differs from Mbpp/16 underscore-separated lowercase syntax. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-3",
+      "scope_sha256": "7ef05e9a5229335a5a3bc0bb54a1e5b552e4b860d9a47a5b6e4778ec673ac96b",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 24 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. get_protein_group_content specifies an output record but does not define its input records and lookup protocol. Clarify these before approval. Check complete_features against its amended object protocol.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Levenshtein edit distance is distinct from the character-removal operations in Mbpp/11 and Mbpp/18. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-max_interval_intersec",
+      "scope_sha256": "95c54154cf994f48069bcd34a62515bfe9780e2a07e7f0e82bd6e611ead39c88",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 56cce5b0c5d513f88b9b5fad3b4f23cd321679d29da04c90984aee89910d10ce. https://github.com/jilljenn/tryalgo/blob/89a4dd9655e7b6b0a176f72b4c60d0196420dfe1/LICENSE SHA-256 e8b02cb17f8d6416c790ac53ea7fa8983e07a9ee5ccf2add907ff7a71f83f94f. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Half-open endpoint sweep returns the maximum depth and earliest maximizing coordinate, with an explicit empty-input case.",
+      "semantic_overlap_evidence": "Mbpp/62 automated similarity flag. List minimum and interval sweep with a depth/coordinate result are distinct operations. Human disposition required. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-write_graph",
+      "scope_sha256": "4aee818ba373127a003c29b839aaca3d72c3d240c77bc76ceca4adab01c69d7c",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 a1d38853483429a3aa93682c00ce66a8ba482a9c4378e96d9da8b334da7b917a. https://github.com/jilljenn/tryalgo/blob/89a4dd9655e7b6b0a176f72b4c60d0196420dfe1/LICENSE SHA-256 e8b02cb17f8d6416c790ac53ea7fa8983e07a9ee5ccf2add907ff7a71f83f94f. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Pinned file write opens a named DOT file for truncation, with indexed labels and directed/undirected color rules.",
+      "semantic_overlap_evidence": "No automated flag. DOT serialization and file writes do not implement a frozen pilot contract. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-distance_to_end",
+      "scope_sha256": "8c2e69e8001e5ed5096c4eaa2bf1b2d66eb358e1ca0dd19cf5bc0b203964f75b",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 ecb9e8bdf919c74ef5c03f842d52ae000102c33361a119123dbce0f1ac93ddb9. https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/LICENSE.md SHA-256 aa5f08b59e979fcb94975511f468edc3121f5f93c9b0752c9406937e4c26c692. The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 0 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. Pinned Trimesh MIT notice gives 2015; catalog gives 2019.",
+      "prompt_quality_evidence": "REVIEW recommendation. Seekable binary stream; returns end offset minus starting offset and restores the original position.",
+      "semantic_overlap_evidence": "No automated flag. Byte-offset arithmetic on a stream differs from list or tuple difference operations. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-absolute_abundance",
+      "scope_sha256": "eafe6bda1dac09b6321bba30f0bfa78255d502d8a32e42f6933bbbfff8fb3969",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 98e8e755a2173c06717756caddb6ece60d4c104c8f0a8c709d40529e828317f4. https://github.com/christophertbrown/bioscripts/blob/83b2566b3a5745437ec651cd6cafddd056846240/LICENSE SHA-256 408deee5e78d68e2e2e9e1d89442216926eeaf33fd802d236d6864ef21b5b1b3. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Requires equal-length sample sequences aligned to positive totals and preserves the raw Unassembled remainder.",
+      "semantic_overlap_evidence": "Mbpp/66 automated similarity flag. Per-sample normalized percentages and remainders differ from counting positive entries. Human disposition required. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "validation-1",
+      "scope_sha256": "6c1569dda125ed66109d92cb37b8dc7cd461f0308ef28aa6a984b074488d760c",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 21 used Git tree evidence and 4 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. histogram omits equal-count tie ordering and the truthy-callable restriction addressed for smoke v4. to_triplets still leaves the exact output type and mixed-list behavior unclear. sample also assumes a field/slicer protocol.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Histogram summarizes value frequencies and to_triplets groups consecutive items; neither implements Mbpp/19 duplicate detection or Mbpp/65 flatten-and-sum. Check the exact validation prompt versions. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-execute",
+      "scope_sha256": "02edc22601d9e27e7d6937ae242295f294171f126f99dfba89641595a098519b",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 715d2415b5ddcd6b7173967e59dac9488d3286e9b66ccde8d630bae8789d2a08. https://github.com/CxAalto/gtfspy/blob/bddba4b74faae6c1b91202f19184811e326547e5/LICENSE.txt SHA-256 a3852fa27c0db61e5303eb11987177445b57fe61f0edd5d92823e354a0e2b99d. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 1 used Git tree evidence and 0 used publisher archive evidence. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Narrow cursor protocol requires a positional tuple, one placeholder per value, and no literal question marks; debug text is separate from the unchanged forwarded arguments.",
+      "semantic_overlap_evidence": "No automated flag. Debug formatting plus cursor delegation is not among the frozen contracts. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-4",
+      "scope_sha256": "e4302c61129856e77cca5165e0ef81bded7649b3580da4190b9b031cd914cb75",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 18 used Git tree evidence and 7 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. select_nodeids relies on the Xmrs object/filter contract, and val_to_mrc names a format conversion without specifying its mapping. Review project-specific inputs before approval.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. create_primes generates primes, whereas the frozen number tasks ask for other properties. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-5",
+      "scope_sha256": "ab86d650593dc29db4e0316c8192efd475cb82c9d976628f41b3d3882622f517",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 13 used Git tree evidence and 12 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. setTabURLs names the IWebTranslator interface without specifying the translation method. buff_internal_eval depends on an external BUFF model; review a self-contained contract for both.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Inverse permutations and rank conversion are distinct from Mbpp/64 tuple-field sorting. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-split_extension",
+      "scope_sha256": "35502e14aeffedf77419836f5723c14fcc470f92bed1baaf5b5532724344a12f",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 ecb9e8bdf919c74ef5c03f842d52ae000102c33361a119123dbce0f1ac93ddb9. https://github.com/mikedh/trimesh/blob/25e059bf6d4caa74f62ffd58ce4f61a90ee4e518/LICENSE.md SHA-256 aa5f08b59e979fcb94975511f468edc3121f5f93c9b0752c9406937e4c26c692. The pinned notice grants MIT terms for the software and documentation. The selected tracked file is under that root, outside vendored paths, and no overriding notice was found in the publisher archive or the file header. Coverage is recommended for human confirmation. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 0 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. Pinned Trimesh MIT notice gives 2015; catalog gives 2019.",
+      "prompt_quality_evidence": "REVIEW recommendation. Full pinned file confirms first case-sensitive literal suffix, no required preceding period, and last-period fallback including an empty trailing component.",
+      "semantic_overlap_evidence": "No automated flag. Suffix extraction differs from removing selected character occurrences in Mbpp/11 or Mbpp/18. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-6",
+      "scope_sha256": "3b7a7a4a8bf1c79b9a57bf9585e4b61160c5e92109c97b9c0b747096c566ac78",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 12 used Git tree evidence and 13 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. sign_tx depends on an unstated transaction and signing interface. get_location_id and find_snapshot_schedule_id omit their lookup data/interface contracts. Require standalone inputs or replacements.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. URI port removal does not implement the character-removal contracts in Mbpp/11 or Mbpp/18. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-7",
+      "scope_sha256": "fd49668cb539c68745500557c65d2333705063ee9e51c7966af4773715db4722",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 25 pinned source and root-notice records for this scope. 14 used Git tree evidence and 11 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. samtoolsMpileup and vcfutilsConsensus explicitly depend on external command-line tools. getSelectedTab assumes Tab and URL types and a prior setTabURLs call. Review these requirements before acceptance.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. getSelectedTab also shares external setup with train-5 setTabURLs, a prompt dependency within training. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "exception-get_volumes_from",
+      "scope_sha256": "1f144bc3c5216e7a32dd1b0af4046b1c1fc217a1dae4d73116cb4d042187ad17",
+      "decision": "PENDING",
+      "file_license_evidence": "Pinned source SHA-256 9efe33ffba6678c2ca070e913b90cdafa00397aaea458a5a3a70f5ba84887ade. https://github.com/merll/docker-map/blob/e14fe86a6ff5c33d121eb2f9157e9359cb80dd02/LICENSE SHA-256 c908ad5b8634025f68dbef331451755a140b673eb2d85d0bc95924c591648c96. Cached pinned source and root notices. Confirm source-file scope and any applicable notices against the prior audit. approval-evidence.json binds 1 pinned source and root-notice records for this scope. 0 used Git tree evidence and 1 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "REVIEW recommendation. Caller supplies collection and naming interfaces; include_volumes and parent-name mode govern exact calls, filtering, order and read-only suffixes. No Docker or file I/O.",
+      "semantic_overlap_evidence": "No automated flag. Mount-name assembly from object inputs differs from the frozen pilot contracts. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "train-8",
+      "scope_sha256": "1a786e4c07981faa4f274aa7a46f3a4b3f2655dd0c3516342055aa20abc67df1",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 15 pinned source and root-notice records for this scope. 10 used Git tree evidence and 5 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. get_instance_volumes does not define Docker inspection keys and print_tree_recursive assumes a decision-tree object protocol. norm_shape, fix_jp2_image and get_gene_seqs have clarifying clauses in the exact packet.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Palindrome detection differs from Mbpp/56, which tests a numeric identity with the reversed value. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    },
+    {
+      "batch": "validation-2",
+      "scope_sha256": "8de9ef8594a3d77b18463a0b9e66c3e122e090fd93890fbc89428ff65ba8eeac",
+      "decision": "PENDING",
+      "file_license_evidence": "approval-evidence.json binds 14 pinned source and root-notice records for this scope. 7 used Git tree evidence and 7 used publisher archive evidence. Archive checks cover exported paths; scope outside that inventory is not established. ",
+      "prompt_quality_evidence": "HOLD recommendation. pairwise says both yield and return a list and appends a terminal sentinel. It substantially duplicates train-1 this_and_prev. permission_check still needs the message and permissions data contract.",
+      "semantic_overlap_evidence": "No automated MBPP+ flag. Cross-split near-duplicate: pairwise versus train-1 this_and_prev. Require a same-split replacement or an explicitly revised selection. The checked pilot has 20 tasks; automated screening alone cannot establish semantic separation."
+    }
+  ]
+}
