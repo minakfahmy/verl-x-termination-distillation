@@ -1,0 +1,167 @@
+[
+ {
+  "comparison": "S - T0",
+  "metric": "U",
+  "estimate": 0.04,
+  "ci95": [
+   -0.06,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "S - T0",
+  "metric": "F",
+  "estimate": 0.06,
+  "ci95": [
+   -0.02,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "S - T0",
+  "metric": "gap",
+  "estimate": 0.02,
+  "ci95": [
+   -0.1,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "S - T0",
+  "metric": "premature",
+  "estimate": 0.02,
+  "ci95": [
+   0.0,
+   0.06
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "S - T0",
+  "metric": "closed",
+  "estimate": 0.06,
+  "ci95": [
+   -0.02,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - T0",
+  "metric": "U",
+  "estimate": 0.06,
+  "ci95": [
+   -0.02,
+   0.16
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - T0",
+  "metric": "F",
+  "estimate": 0.08,
+  "ci95": [
+   -0.02,
+   0.18
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - T0",
+  "metric": "gap",
+  "estimate": 0.02,
+  "ci95": [
+   -0.12,
+   0.16
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - T0",
+  "metric": "premature",
+  "estimate": 0.02,
+  "ci95": [
+   0.0,
+   0.06
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - T0",
+  "metric": "closed",
+  "estimate": 0.08,
+  "ci95": [
+   0.0,
+   0.18
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - S",
+  "metric": "U",
+  "estimate": 0.02,
+  "ci95": [
+   -0.1,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - S",
+  "metric": "F",
+  "estimate": 0.02,
+  "ci95": [
+   -0.08,
+   0.12
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - S",
+  "metric": "gap",
+  "estimate": 0.0,
+  "ci95": [
+   -0.16,
+   0.16
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - S",
+  "metric": "premature",
+  "estimate": 0.0,
+  "ci95": [
+   -0.06,
+   0.06
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D1 - S",
+  "metric": "closed",
+  "estimate": 0.02,
+  "ci95": [
+   -0.1,
+   0.14
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ }
+]

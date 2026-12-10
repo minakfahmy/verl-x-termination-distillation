@@ -1,0 +1,167 @@
+[
+ {
+  "comparison": "D2 - D1",
+  "metric": "U",
+  "estimate": 0.36,
+  "ci95": [
+   0.22,
+   0.5
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - D1",
+  "metric": "F",
+  "estimate": -0.16,
+  "ci95": [
+   -0.3,
+   -0.02
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - D1",
+  "metric": "gap",
+  "estimate": -0.52,
+  "ci95": [
+   -0.66,
+   -0.38
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - D1",
+  "metric": "premature",
+  "estimate": 0.42,
+  "ci95": [
+   0.28,
+   0.56
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - D1",
+  "metric": "closed",
+  "estimate": 0.78,
+  "ci95": [
+   0.66,
+   0.88
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - S",
+  "metric": "U",
+  "estimate": 0.38,
+  "ci95": [
+   0.24,
+   0.52
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - S",
+  "metric": "F",
+  "estimate": -0.14,
+  "ci95": [
+   -0.26,
+   -0.02
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - S",
+  "metric": "gap",
+  "estimate": -0.52,
+  "ci95": [
+   -0.66,
+   -0.38
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - S",
+  "metric": "premature",
+  "estimate": 0.42,
+  "ci95": [
+   0.28,
+   0.56
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - S",
+  "metric": "closed",
+  "estimate": 0.8,
+  "ci95": [
+   0.66,
+   0.92
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - T0",
+  "metric": "U",
+  "estimate": 0.42,
+  "ci95": [
+   0.28,
+   0.56
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - T0",
+  "metric": "F",
+  "estimate": -0.08,
+  "ci95": [
+   -0.18,
+   0.02
+  ],
+  "problems": 50,
+  "verdict": "could be luck"
+ },
+ {
+  "comparison": "D2 - T0",
+  "metric": "gap",
+  "estimate": -0.5,
+  "ci95": [
+   -0.64,
+   -0.36
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - T0",
+  "metric": "premature",
+  "estimate": 0.44,
+  "ci95": [
+   0.3,
+   0.58
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ },
+ {
+  "comparison": "D2 - T0",
+  "metric": "closed",
+  "estimate": 0.86,
+  "ci95": [
+   0.76,
+   0.96
+  ],
+  "problems": 50,
+  "verdict": "real difference"
+ }
+]
